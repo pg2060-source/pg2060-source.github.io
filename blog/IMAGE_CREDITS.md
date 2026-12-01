@@ -56,6 +56,23 @@ The Rio photo was already hotlinked from Unsplash (`photo-1483729558449-99ef09a8
 - License: [Unsplash License](https://unsplash.com/license)
 - Local files: `images/rio-640.webp`, `images/rio-1200.webp`, `images/rio-1600.webp`
 
+
+## Florianópolis
+
+- What it shows: the dunes and shoreline of Praia da Joaquina, Florianópolis.
+- File on Wikimedia Commons: [Praia da Joaquina Dunes.jpg](https://commons.wikimedia.org/wiki/File:Praia_da_Joaquina_Dunes.jpg)
+- Author: Mike Vondran
+- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Local files: `images/florianopolis-640.webp`, `images/florianopolis-1200.webp`, `images/florianopolis-1600.webp`
+
+## Balneário Piçarras
+
+- What it shows: an aerial view of the seafront at Praia de Piçarras da Barra Sul, Balneário Piçarras.
+- File on Wikimedia Commons: [Renato Soares Praia de Piçarras da Barra Sul Balneário Piçarras, SC (39055370440).jpg](https://commons.wikimedia.org/wiki/File:Renato_Soares_Praia_de_Pi%C3%A7arras_da_Barra_Sul_Balne%C3%A1rio_Pi%C3%A7arras,_SC_(39055370440).jpg)
+- Author: Renato Soares / [MTur Destinos](https://www.flickr.com/people/163189519@N03)
+- License: Public domain. The file page uses a Flickr Public Domain Mark, reviewed by FlickreviewR 2. The description asks for credit to Renato Soares/MTur.
+- Local files: `images/picarras-640.webp`, `images/picarras-1200.webp`, `images/picarras-1600.webp`
+
 ## Continents
 
 Photos for the continent cards and galleries. Each license was read from the Wikimedia Commons file page. The WebP files are resized copies. South America still uses the site's own Iguazú photograph and is not listed here.
