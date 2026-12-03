@@ -1,0 +1,476 @@
+{
+ "esquema": 1,
+ "sitio": "https://pabloyluisagarcia.com",
+ "actualizado": "2026-12-02T13:30:00-03:00",
+ "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía.",
+ "periodo": {
+  "desde": "2026-11-23",
+  "hasta": "2026-12-01"
+ },
+ "resumen": {
+  "hoy": {
+   "usuarios": null,
+   "sesiones": null,
+   "nota": "Hoy todavía no hay datos: Google Analytics tarda unas horas en mostrarlos."
+  },
+  "ayer": {
+   "usuarios": 1,
+   "sesiones": 2
+  },
+  "ultimos7": {
+   "usuarios": 4,
+   "sesiones": 9,
+   "paginas_vistas": 10
+  },
+  "anteriores7": {
+   "usuarios": 9,
+   "sesiones": 14,
+   "paginas_vistas": 20,
+   "nota": "Solo incluye los días 23 y 24 de noviembre (cuando empezó la medición), por eso la comparación no es justa."
+  },
+  "total": {
+   "usuarios": 12,
+   "sesiones": 23,
+   "paginas_vistas": 30,
+   "usuarios_nuevos": 11,
+   "tasa_interaccion": 0.522,
+   "rebote": 0.478,
+   "duracion_media_seg": 181,
+   "tiempo_activo_seg": 503
+  },
+  "google": {
+   "clics": 1,
+   "impresiones": 13,
+   "ctr": 0.077,
+   "posicion_media": null,
+   "nota": "Datos de Search Console del 26 nov al 1 dic."
+  }
+ },
+ "visitas_por_dia": [
+  {
+   "fecha": "2026-11-23",
+   "usuarios": 5,
+   "sesiones": 7,
+   "paginas_vistas": 11,
+   "usuarios_nuevos": 4
+  },
+  {
+   "fecha": "2026-11-24",
+   "usuarios": 4,
+   "sesiones": 7,
+   "paginas_vistas": 9,
+   "usuarios_nuevos": 4
+  },
+  {
+   "fecha": "2026-11-25",
+   "usuarios": 1,
+   "sesiones": 2,
+   "paginas_vistas": 2,
+   "usuarios_nuevos": 1
+  },
+  {
+   "fecha": "2026-11-26",
+   "usuarios": 2,
+   "sesiones": 3,
+   "paginas_vistas": 4,
+   "usuarios_nuevos": 1
+  },
+  {
+   "fecha": "2026-11-27",
+   "usuarios": 0,
+   "sesiones": 1,
+   "paginas_vistas": 1,
+   "usuarios_nuevos": 0
+  },
+  {
+   "fecha": "2026-11-28",
+   "usuarios": 0,
+   "sesiones": 0,
+   "paginas_vistas": 0,
+   "usuarios_nuevos": 0
+  },
+  {
+   "fecha": "2026-11-29",
+   "usuarios": 0,
+   "sesiones": 0,
+   "paginas_vistas": 0,
+   "usuarios_nuevos": 0
+  },
+  {
+   "fecha": "2026-11-30",
+   "usuarios": 1,
+   "sesiones": 1,
+   "paginas_vistas": 1,
+   "usuarios_nuevos": 1
+  },
+  {
+   "fecha": "2026-12-01",
+   "usuarios": 1,
+   "sesiones": 2,
+   "paginas_vistas": 2,
+   "usuarios_nuevos": 0
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
+   "clave": "direct",
+   "sesiones": 21,
+   "usuarios": 11
+  },
+  {
+   "nombre": "Google (búsqueda orgánica)",
+   "clave": "organic",
+   "sesiones": 2,
+   "usuarios": 1
+  },
+  {
+   "nombre": "YouTube / redes",
+   "clave": "social",
+   "sesiones": 0,
+   "usuarios": 0
+  },
+  {
+   "nombre": "Otros sitios (referidos)",
+   "clave": "referral",
+   "sesiones": 0,
+   "usuarios": 0
+  }
+ ],
+ "paises": [
+  {
+   "nombre": "Brasil",
+   "usuarios": 6,
+   "sesiones": 14
+  },
+  {
+   "nombre": "Colombia",
+   "usuarios": 3,
+   "sesiones": 6
+  },
+  {
+   "nombre": "Estados Unidos",
+   "usuarios": 2,
+   "sesiones": 2
+  },
+  {
+   "nombre": "Hong Kong",
+   "usuarios": 1,
+   "sesiones": 1
+  }
+ ],
+ "dispositivos": [
+  {
+   "nombre": "Celular",
+   "usuarios": 9,
+   "sesiones": 19
+  },
+  {
+   "nombre": "Computadora",
+   "usuarios": 3,
+   "sesiones": 4
+  }
+ ],
+ "paginas_top": [
+  {
+   "ruta": "/",
+   "nombre": "Inicio",
+   "vistas": 23,
+   "usuarios": 11,
+   "segundos_activos": 318
+  },
+  {
+   "ruta": "/guides/santa-catarina/",
+   "nombre": "Guía de Santa Catarina",
+   "vistas": 2,
+   "usuarios": 2,
+   "segundos_activos": 141
+  },
+  {
+   "ruta": "/blog/",
+   "nombre": "Blog (portada)",
+   "vistas": 2,
+   "usuarios": 2,
+   "segundos_activos": 11
+  },
+  {
+   "ruta": "/blog/north-america/belize/",
+   "nombre": "Blog: Belice",
+   "vistas": 1,
+   "usuarios": 1,
+   "segundos_activos": 9
+  },
+  {
+   "ruta": "/no-such-page",
+   "nombre": "Página que no existe (error 404, seguramente una prueba)",
+   "vistas": 2,
+   "usuarios": 1,
+   "segundos_activos": 24
+  }
+ ],
+ "clics_salientes": [
+  {
+   "destino": "Canal de YouTube de turismo/Rock Island (videos)",
+   "clics": 5
+  },
+  {
+   "destino": "Instagram",
+   "clics": 2
+  },
+  {
+   "destino": "Spotify",
+   "clics": 1
+  },
+  {
+   "destino": "ParksNet (afiliado)",
+   "clics": 0
+  }
+ ],
+ "eventos_clave": [
+  {
+   "nombre": "Pidieron la guía de Santa Catarina (formulario enviado)",
+   "cantidad": 2
+  },
+  {
+   "nombre": "Hicieron clic en la guía desde el inicio",
+   "cantidad": 2
+  },
+  {
+   "nombre": "Clic en botón de la guía",
+   "cantidad": 1
+  }
+ ],
+ "busquedas_google": {
+  "por_dia": [
+   {
+    "fecha": "2026-11-26",
+    "clics": 1,
+    "impresiones": 2
+   },
+   {
+    "fecha": "2026-11-27",
+    "clics": 0,
+    "impresiones": 2
+   },
+   {
+    "fecha": "2026-11-28",
+    "clics": 0,
+    "impresiones": 3
+   },
+   {
+    "fecha": "2026-11-29",
+    "clics": 0,
+    "impresiones": 1
+   },
+   {
+    "fecha": "2026-11-30",
+    "clics": 0,
+    "impresiones": 2
+   },
+   {
+    "fecha": "2026-12-01",
+    "clics": 0,
+    "impresiones": 3
+   }
+  ],
+  "consultas": [
+   {
+    "texto": "santa marta colombia",
+    "impresiones": 2,
+    "clics": 0,
+    "posicion": 32.5
+   },
+   {
+    "texto": "villa de leyva",
+    "impresiones": 2,
+    "clics": 0,
+    "posicion": 11.5
+   },
+   {
+    "texto": "villa de leyva colombia",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 91
+   },
+   {
+    "texto": "santa marta colombie",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 92
+   },
+   {
+    "texto": "uruguay latin america",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 11
+   },
+   {
+    "texto": "south america suriname",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 52
+   },
+   {
+    "texto": "brazil south america",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 58
+   },
+   {
+    "texto": "antigua and barbuda north america",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 82
+   },
+   {
+    "texto": "pablo and luis",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 82
+   }
+  ],
+  "paginas": [
+   {
+    "ruta": "/",
+    "impresiones": 2,
+    "clics": 1,
+    "posicion": 41.5
+   },
+   {
+    "ruta": "/blog/south-america/colombia/santa-marta/",
+    "impresiones": 3,
+    "clics": 0,
+    "posicion": 52.3
+   },
+   {
+    "ruta": "/blog/south-america/colombia/villa-de-leyva/",
+    "impresiones": 3,
+    "clics": 0,
+    "posicion": 38
+   },
+   {
+    "ruta": "/blog/south-america/brazil/",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 58
+   },
+   {
+    "ruta": "/blog/south-america/brazil/rio-de-janeiro/",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 10
+   },
+   {
+    "ruta": "/blog/south-america/suriname/",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 52
+   },
+   {
+    "ruta": "/blog/south-america/uruguay/",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 11
+   },
+   {
+    "ruta": "/blog/north-america/antigua-and-barbuda/",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 82
+   }
+  ],
+  "paises": [
+   {
+    "nombre": "Brasil",
+    "impresiones": 2,
+    "clics": 1
+   },
+   {
+    "nombre": "Estados Unidos",
+    "impresiones": 4,
+    "clics": 0
+   },
+   {
+    "nombre": "Canadá",
+    "impresiones": 2,
+    "clics": 0
+   },
+   {
+    "nombre": "Otros (5 países)",
+    "impresiones": 5,
+    "clics": 0
+   }
+  ]
+ },
+ "estrategias": [
+  {
+   "nombre": "Posts de videos de turismo",
+   "estado": "amarillo",
+   "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
+   "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 1 dic).",
+   "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
+  },
+  {
+   "nombre": "Links de afiliado ParksNet",
+   "estado": "sin_datos",
+   "que_es": "Links en los posts del Acuario Oceánico, Space Adventure y el tour de Balneario Camboriú.",
+   "dato": "0 clics, porque todavía nadie visitó esos posts.",
+   "lectura": "Ya se puede medir: Google Analytics registra los clics que salen del sitio. Se ve en este tablero."
+  },
+  {
+   "nombre": "SEO de inicio y guías",
+   "estado": "amarillo",
+   "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
+   "dato": "13 apariciones en Google y 1 clic en 6 días. El inicio aparece en la posición 41.",
+   "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos (lo mejor del sitio)."
+  },
+  {
+   "nombre": "Mapa del sitio (sitemap)",
+   "estado": "verde",
+   "que_es": "Lista de 80 páginas reenviada a Google el 1 de diciembre.",
+   "dato": "Google lo leyó el 1 dic sin errores ni avisos. 0 de 80 páginas figuran indexadas por ahora.",
+   "lectura": "Bien hecho. La indexación de las páginas nuevas puede tardar varios días."
+  }
+ ],
+ "recomendaciones": [
+  {
+   "prioridad": 1,
+   "titulo": "Poné el link de cada post en la descripción de su video de YouTube",
+   "por_que": "Hoy 21 de 23 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
+   "impacto": "Alto"
+  },
+  {
+   "prioridad": 2,
+   "titulo": "Pedirle a Google que mire los posts más importantes",
+   "por_que": "Ninguno de los 20 posts nuevos tiene visitas ni aparece en Google. Con la herramienta de inspección de URLs de Search Console se pide revisar los más fuertes (por ejemplo los de Santa Catarina).",
+   "impacto": "Alto"
+  },
+  {
+   "prioridad": 3,
+   "titulo": "Llevar gente a la guía de Santa Catarina desde los posts",
+   "por_que": "2 de 2 visitantes de la guía dejaron sus datos y se quedaron más de 2 minutos. Es lo que mejor convierte. Sumar un aviso a la guía en los posts de Santa Catarina.",
+   "impacto": "Alto"
+  },
+  {
+   "prioridad": 4,
+   "titulo": "Excluir nuestras propias visitas de las estadísticas",
+   "por_que": "Hay visitas a una página que no existe (/no-such-page) que parecen pruebas. Con pocos visitantes, cada prueba ensucia los números.",
+   "impacto": "Medio"
+  },
+  {
+   "prioridad": 5,
+   "titulo": "Reforzar Villa de Leyva y Santa Marta",
+   "por_que": "Ya aparecen en Google (Villa de Leyva en posición 11, casi en la primera página). Más texto y links desde otros posts los pueden subir.",
+   "impacto": "Medio"
+  },
+  {
+   "prioridad": 6,
+   "titulo": "Revisar cómo se ve todo en el celular",
+   "por_que": "Más de 8 de cada 10 visitas son desde celular.",
+   "impacto": "Medio"
+  }
+ ],
+ "cobertura_medicion": {
+  "clics_afiliado": "Medibles ya: Google Analytics registra los clics salientes (evento 'click' con la dirección de destino). Para saber qué post originó cada clic de ParksNet habría que agregar un evento propio con data-affiliate-placement; es un cambio chico al sitio, se hace solo con tu OK."
+ }
+}
