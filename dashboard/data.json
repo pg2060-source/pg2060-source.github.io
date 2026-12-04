@@ -1,11 +1,11 @@
 {
  "esquema": 1,
  "sitio": "https://pabloyluisagarcia.com",
- "actualizado": "2026-12-02T13:30:00-03:00",
- "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía.",
+ "actualizado": "2026-12-04T09:20:00-03:00",
+ "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 2 de diciembre. El estado del mapa del sitio (sitemap) no se pudo volver a consultar en esta actualización y se conserva el dato del 1 de diciembre.",
  "periodo": {
   "desde": "2026-11-23",
-  "hasta": "2026-12-01"
+  "hasta": "2026-12-03"
  },
  "resumen": {
   "hoy": {
@@ -14,36 +14,36 @@
    "nota": "Hoy todavía no hay datos: Google Analytics tarda unas horas en mostrarlos."
   },
   "ayer": {
-   "usuarios": 1,
-   "sesiones": 2
+   "usuarios": 0,
+   "sesiones": 0
   },
   "ultimos7": {
-   "usuarios": 4,
-   "sesiones": 9,
-   "paginas_vistas": 10
+   "usuarios": 5,
+   "sesiones": 6,
+   "paginas_vistas": 6
   },
   "anteriores7": {
-   "usuarios": 9,
-   "sesiones": 14,
-   "paginas_vistas": 20,
-   "nota": "Solo incluye los días 23 y 24 de noviembre (cuando empezó la medición), por eso la comparación no es justa."
+   "usuarios": 11,
+   "sesiones": 19,
+   "paginas_vistas": 26,
+   "nota": "Compara el 27 nov–3 dic contra el 20–26 nov. Solo incluye del 23 al 26 de noviembre (cuando empezó la medición), por eso la comparación no es justa."
   },
   "total": {
-   "usuarios": 12,
-   "sesiones": 23,
-   "paginas_vistas": 30,
-   "usuarios_nuevos": 11,
-   "tasa_interaccion": 0.522,
-   "rebote": 0.478,
-   "duracion_media_seg": 181,
-   "tiempo_activo_seg": 503
+   "usuarios": 14,
+   "sesiones": 25,
+   "paginas_vistas": 32,
+   "usuarios_nuevos": 13,
+   "tasa_interaccion": 0.56,
+   "rebote": 0.44,
+   "duracion_media_seg": 169,
+   "tiempo_activo_seg": 540
   },
   "google": {
    "clics": 1,
-   "impresiones": 13,
-   "ctr": 0.077,
-   "posicion_media": null,
-   "nota": "Datos de Search Console del 26 nov al 1 dic."
+   "impresiones": 15,
+   "ctr": 0.067,
+   "posicion_media": 42.9,
+   "nota": "Datos de Search Console del 26 nov al 3 dic."
   }
  },
  "visitas_por_dia": [
@@ -56,14 +56,14 @@
   },
   {
    "fecha": "2026-11-24",
-   "usuarios": 4,
+   "usuarios": 5,
    "sesiones": 7,
    "paginas_vistas": 9,
    "usuarios_nuevos": 4
   },
   {
    "fecha": "2026-11-25",
-   "usuarios": 1,
+   "usuarios": 2,
    "sesiones": 2,
    "paginas_vistas": 2,
    "usuarios_nuevos": 1
@@ -77,7 +77,7 @@
   },
   {
    "fecha": "2026-11-27",
-   "usuarios": 0,
+   "usuarios": 1,
    "sesiones": 1,
    "paginas_vistas": 1,
    "usuarios_nuevos": 0
@@ -109,14 +109,28 @@
    "sesiones": 2,
    "paginas_vistas": 2,
    "usuarios_nuevos": 0
+  },
+  {
+   "fecha": "2026-12-02",
+   "usuarios": 2,
+   "sesiones": 2,
+   "paginas_vistas": 2,
+   "usuarios_nuevos": 2
+  },
+  {
+   "fecha": "2026-12-03",
+   "usuarios": 0,
+   "sesiones": 0,
+   "paginas_vistas": 0,
+   "usuarios_nuevos": 0
   }
  ],
  "fuentes": [
   {
    "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
    "clave": "direct",
-   "sesiones": 21,
-   "usuarios": 11
+   "sesiones": 23,
+   "usuarios": 13
   },
   {
    "nombre": "Google (búsqueda orgánica)",
@@ -140,8 +154,8 @@
  "paises": [
   {
    "nombre": "Brasil",
-   "usuarios": 6,
-   "sesiones": 14
+   "usuarios": 8,
+   "sesiones": 16
   },
   {
    "nombre": "Colombia",
@@ -162,8 +176,8 @@
  "dispositivos": [
   {
    "nombre": "Celular",
-   "usuarios": 9,
-   "sesiones": 19
+   "usuarios": 11,
+   "sesiones": 21
   },
   {
    "nombre": "Computadora",
@@ -175,16 +189,9 @@
   {
    "ruta": "/",
    "nombre": "Inicio",
-   "vistas": 23,
-   "usuarios": 11,
-   "segundos_activos": 318
-  },
-  {
-   "ruta": "/guides/santa-catarina/",
-   "nombre": "Guía de Santa Catarina",
-   "vistas": 2,
-   "usuarios": 2,
-   "segundos_activos": 141
+   "vistas": 25,
+   "usuarios": 13,
+   "segundos_activos": 355
   },
   {
    "ruta": "/blog/",
@@ -194,11 +201,11 @@
    "segundos_activos": 11
   },
   {
-   "ruta": "/blog/north-america/belize/",
-   "nombre": "Blog: Belice",
-   "vistas": 1,
-   "usuarios": 1,
-   "segundos_activos": 9
+   "ruta": "/guides/santa-catarina/",
+   "nombre": "Guía de Santa Catarina",
+   "vistas": 2,
+   "usuarios": 2,
+   "segundos_activos": 141
   },
   {
    "ruta": "/no-such-page",
@@ -206,6 +213,13 @@
    "vistas": 2,
    "usuarios": 1,
    "segundos_activos": 24
+  },
+  {
+   "ruta": "/blog/north-america/belize/",
+   "nombre": "Blog: Belice",
+   "vistas": 1,
+   "usuarios": 1,
+   "segundos_activos": 9
   }
  ],
  "clics_salientes": [
@@ -219,6 +233,10 @@
   },
   {
    "destino": "Spotify",
+   "clics": 1
+  },
+  {
+   "destino": "GetYourGuide (tour)",
    "clics": 1
   },
   {
@@ -271,6 +289,16 @@
     "fecha": "2026-12-01",
     "clics": 0,
     "impresiones": 3
+   },
+   {
+    "fecha": "2026-12-02",
+    "clics": 0,
+    "impresiones": 1
+   },
+   {
+    "fecha": "2026-12-03",
+    "clics": 0,
+    "impresiones": 1
    }
   ],
   "consultas": [
@@ -327,6 +355,12 @@
     "impresiones": 1,
     "clics": 0,
     "posicion": 82
+   },
+   {
+    "texto": "uruguagio",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 69
    }
   ],
   "paginas": [
@@ -349,6 +383,18 @@
     "posicion": 38
    },
    {
+    "ruta": "/blog/south-america/uruguay/",
+    "impresiones": 2,
+    "clics": 0,
+    "posicion": 40
+   },
+   {
+    "ruta": "/blog/",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 8
+   },
+   {
     "ruta": "/blog/south-america/brazil/",
     "impresiones": 1,
     "clics": 0,
@@ -367,12 +413,6 @@
     "posicion": 52
    },
    {
-    "ruta": "/blog/south-america/uruguay/",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 11
-   },
-   {
     "ruta": "/blog/north-america/antigua-and-barbuda/",
     "impresiones": 1,
     "clics": 0,
@@ -381,14 +421,14 @@
   ],
   "paises": [
    {
+    "nombre": "Estados Unidos",
+    "impresiones": 5,
+    "clics": 0
+   },
+   {
     "nombre": "Brasil",
     "impresiones": 2,
     "clics": 1
-   },
-   {
-    "nombre": "Estados Unidos",
-    "impresiones": 4,
-    "clics": 0
    },
    {
     "nombre": "Canadá",
@@ -396,8 +436,8 @@
     "clics": 0
    },
    {
-    "nombre": "Otros (5 países)",
-    "impresiones": 5,
+    "nombre": "Otros (6 países)",
+    "impresiones": 6,
     "clics": 0
    }
   ]
@@ -407,7 +447,7 @@
    "nombre": "Posts de videos de turismo",
    "estado": "amarillo",
    "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
-   "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 1 dic).",
+   "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 2 dic).",
    "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
   },
   {
@@ -421,7 +461,7 @@
    "nombre": "SEO de inicio y guías",
    "estado": "amarillo",
    "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
-   "dato": "13 apariciones en Google y 1 clic en 6 días. El inicio aparece en la posición 41.",
+   "dato": "15 apariciones en Google y 1 clic entre el 26 nov y el 3 dic. El inicio aparece en la posición 41.",
    "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos (lo mejor del sitio)."
   },
   {
@@ -436,7 +476,7 @@
   {
    "prioridad": 1,
    "titulo": "Poné el link de cada post en la descripción de su video de YouTube",
-   "por_que": "Hoy 21 de 23 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
+   "por_que": "Hoy 23 de 25 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
    "impacto": "Alto"
   },
   {
