@@ -373,10 +373,10 @@ footer {
   color: #fff;
   font-weight: 500;
   text-shadow:
-    0 0 2px rgba(0, 0, 0, 0.9),
-    0 1px 2px rgba(0, 0, 0, 0.8),
-    0 0 6px rgba(0, 0, 0, 0.65),
-    0 0 12px rgba(0, 0, 0, 0.4);
+    0 0 2px rgba(0, 0, 0, 1),
+    0 1px 3px rgba(0, 0, 0, 0.9),
+    0 0 7px rgba(0, 0, 0, 0.75),
+    0 0 12px rgba(0, 0, 0, 0.48);
 }
 
 .dest-tag {
@@ -502,10 +502,10 @@ footer {
   font-size: 16px;
   font-weight: 500;
   text-shadow:
-    0 0 2px rgba(0, 0, 0, 0.85),
-    0 1px 2px rgba(0, 0, 0, 0.75),
-    0 0 8px rgba(0, 0, 0, 0.6),
-    0 0 16px rgba(0, 0, 0, 0.38);
+    0 0 2px rgba(0, 0, 0, 1),
+    0 1px 3px rgba(0, 0, 0, 0.9),
+    0 0 8px rgba(0, 0, 0, 0.75),
+    0 0 16px rgba(0, 0, 0, 0.5);
 }
 
 .dest-panel-content {
@@ -930,10 +930,10 @@ footer {
   letter-spacing: 0.01em;
   color: #fff;
   text-shadow:
-    0 0 2px rgba(0, 0, 0, 0.95),
-    0 1px 2px rgba(0, 0, 0, 0.85),
-    0 0 5px rgba(0, 0, 0, 0.7),
-    0 0 10px rgba(0, 0, 0, 0.45);
+    0 0 2px rgba(0, 0, 0, 1),
+    0 1px 3px rgba(0, 0, 0, 0.92),
+    0 0 6px rgba(0, 0, 0, 0.8),
+    0 0 10px rgba(0, 0, 0, 0.5);
 }
 
 a:focus-visible,
