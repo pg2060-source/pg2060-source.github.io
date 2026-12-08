@@ -462,11 +462,12 @@ footer {
   object-fit: cover;
 }
 
-/* A slight lift for travel photos. Heroes and photo cards only, not logos or UI. */
+/* A slight lift for travel photos. Heroes, photo cards, and in-article photos, not logos or UI. */
 .dest-panel-hero img,
 .destination-card img,
 .tour-card-img,
-.video-card img {
+.video-card img,
+.post-figure img {
   filter: saturate(1.1) contrast(1.05);
 }
 
@@ -919,6 +920,37 @@ footer {
 }
 
 .photo-credit a:hover {
+  color: var(--apple-dark);
+}
+
+/* In-article photos. Same width as the text column, same radius as the video frame. */
+.city-copy .post-figure {
+  margin: 8px 0 28px;
+}
+
+.city-copy .post-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+}
+
+.city-copy .post-figure figcaption {
+  margin: 8px 0 0;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+  color: var(--apple-gray);
+}
+
+.city-copy .post-figure figcaption a {
+  color: var(--apple-gray);
+  font-weight: 400;
+  text-underline-offset: 2px;
+}
+
+.city-copy .post-figure figcaption a:hover {
   color: var(--apple-dark);
 }
 
