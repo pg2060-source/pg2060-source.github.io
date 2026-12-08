@@ -344,13 +344,23 @@ footer {
 
 .destination-card-overlay {
   position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.0) 55%);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* Scrim is only as tall as the title strip. The fade lives in the top padding,
+     so the photo above the text stays clear. */
+  background-image:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.58)),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.66));
+  background-size: 100% 44px, 100% calc(100% - 44px);
+  background-position: top, bottom;
+  background-repeat: no-repeat;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: 24px;
+  padding: 44px 24px 24px;
   text-align: left;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 16px rgba(0, 0, 0, 0.35);
 }
 
 .destination-card-overlay h2 {
@@ -365,7 +375,7 @@ footer {
 
 .destination-card-overlay span {
   font-size: 13px;
-  color: rgba(255,255,255,0.7);
+  color: rgba(255,255,255,0.88);
   font-weight: 400;
 }
 
@@ -452,15 +462,31 @@ footer {
   object-fit: cover;
 }
 
+/* A slight lift for travel photos. Heroes and photo cards only, not logos or UI. */
+.dest-panel-hero img,
+.destination-card img,
+.tour-card-img,
+.video-card img {
+  filter: saturate(1.1) contrast(1.05);
+}
+
 .dest-panel-hero-overlay {
   position: absolute;
-  inset: 0;
-  background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.55) 100%);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* Scrim hugs the heading. The top padding is a fade to clear, so the rest of the photo is untouched. */
+  background-image:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.55)),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.64));
+  background-size: 100% 72px, 100% calc(100% - 72px);
+  background-position: top, bottom;
+  background-repeat: no-repeat;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-end;
-  padding-bottom: 48px;
+  padding: 72px 24px 48px;
   text-align: center;
 }
 
@@ -472,12 +498,13 @@ footer {
   letter-spacing: -0.025em;
   line-height: 1.1;
   margin-bottom: 8px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 16px rgba(0, 0, 0, 0.35);
 }
 
 .dest-panel-hero-overlay p {
-  color: rgba(255,255,255,0.75);
+  color: rgba(255,255,255,0.92);
   font-size: 16px;
-  text-shadow: none;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 16px rgba(0, 0, 0, 0.35);
 }
 
 .dest-panel-content {
@@ -900,7 +927,7 @@ footer {
   font-size: 11px;
   font-weight: 400;
   letter-spacing: 0.01em;
-  color: rgba(255,255,255,0.62);
+  color: rgba(255,255,255,0.86);
 }
 
 a:focus-visible,
@@ -940,7 +967,7 @@ button:focus-visible {
 
 .post-hero .dest-panel-hero-overlay h1 {
   max-width: 18em;
-  padding: 0 24px;
+  padding: 0;
   font-size: clamp(1.55rem, 3.6vw, 2.35rem);
 }
 
