@@ -344,39 +344,39 @@ footer {
 
 .destination-card-overlay {
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  /* Scrim is only as tall as the title strip. The fade lives in the top padding,
-     so the photo above the text stays clear. */
-  background-image:
-    linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.58)),
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.66));
-  background-size: 100% 44px, 100% calc(100% - 44px);
-  background-position: top, bottom;
-  background-repeat: no-repeat;
+  inset: 0;
+  background: none;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: 44px 24px 24px;
+  padding: 24px;
   text-align: left;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 16px rgba(0, 0, 0, 0.35);
 }
 
 .destination-card-overlay h2 {
   font-size: 22px;
   font-weight: 700;
-  color: #f5f5f7;
+  color: #fff;
   letter-spacing: -0.02em;
   line-height: normal;
   margin-top: 0;
   margin-bottom: 4px;
+  text-shadow:
+    0 0 2px rgba(0, 0, 0, 0.85),
+    0 1px 2px rgba(0, 0, 0, 0.75),
+    0 0 8px rgba(0, 0, 0, 0.55),
+    0 0 16px rgba(0, 0, 0, 0.32);
 }
 
 .destination-card-overlay span {
   font-size: 13px;
-  color: rgba(255,255,255,0.88);
-  font-weight: 400;
+  color: #fff;
+  font-weight: 500;
+  text-shadow:
+    0 0 2px rgba(0, 0, 0, 0.9),
+    0 1px 2px rgba(0, 0, 0, 0.8),
+    0 0 6px rgba(0, 0, 0, 0.65),
+    0 0 12px rgba(0, 0, 0, 0.4);
 }
 
 .dest-tag {
@@ -472,39 +472,40 @@ footer {
 
 .dest-panel-hero-overlay {
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  /* Scrim hugs the heading. The top padding is a fade to clear, so the rest of the photo is untouched. */
-  background-image:
-    linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.55)),
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.64));
-  background-size: 100% 72px, 100% calc(100% - 72px);
-  background-position: top, bottom;
-  background-repeat: no-repeat;
+  inset: 0;
+  background: none;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-end;
-  padding: 72px 24px 48px;
+  padding-bottom: 48px;
   text-align: center;
 }
 
 .dest-panel-hero-overlay h1,
 .dest-panel-hero-overlay h2 {
-  color: #f5f5f7;
+  color: #fff;
   font-size: clamp(2rem, 5vw, 3.2rem);
   font-weight: 700;
   letter-spacing: -0.025em;
   line-height: 1.1;
   margin-bottom: 8px;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 16px rgba(0, 0, 0, 0.35);
+  text-shadow:
+    0 0 2px rgba(0, 0, 0, 0.8),
+    0 1px 3px rgba(0, 0, 0, 0.7),
+    0 0 12px rgba(0, 0, 0, 0.5),
+    0 0 22px rgba(0, 0, 0, 0.28);
 }
 
 .dest-panel-hero-overlay p {
-  color: rgba(255,255,255,0.92);
+  color: #fff;
   font-size: 16px;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45), 0 2px 16px rgba(0, 0, 0, 0.35);
+  font-weight: 500;
+  text-shadow:
+    0 0 2px rgba(0, 0, 0, 0.85),
+    0 1px 2px rgba(0, 0, 0, 0.75),
+    0 0 8px rgba(0, 0, 0, 0.6),
+    0 0 16px rgba(0, 0, 0, 0.38);
 }
 
 .dest-panel-content {
@@ -925,9 +926,14 @@ footer {
   display: block;
   margin-top: 8px;
   font-size: 11px;
-  font-weight: 400;
+  font-weight: 600;
   letter-spacing: 0.01em;
-  color: rgba(255,255,255,0.86);
+  color: #fff;
+  text-shadow:
+    0 0 2px rgba(0, 0, 0, 0.95),
+    0 1px 2px rgba(0, 0, 0, 0.85),
+    0 0 5px rgba(0, 0, 0, 0.7),
+    0 0 10px rgba(0, 0, 0, 0.45);
 }
 
 a:focus-visible,
@@ -967,7 +973,7 @@ button:focus-visible {
 
 .post-hero .dest-panel-hero-overlay h1 {
   max-width: 18em;
-  padding: 0;
+  padding: 0 24px;
   font-size: clamp(1.55rem, 3.6vw, 2.35rem);
 }
 
