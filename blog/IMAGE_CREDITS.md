@@ -65,6 +65,22 @@ The Rio photo was already hotlinked from Unsplash (`photo-1483729558449-99ef09a8
 - License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
 - Local files: `images/florianopolis-640.webp`, `images/florianopolis-1200.webp`, `images/florianopolis-1600.webp`
 
+### Joaquina Beach guide
+
+- What it shows: a surfer riding a wave at Praia da Joaquina, Florianópolis. The file description and Flickr coordinates (-27.629809, -48.447059) place it on that beach.
+- File on Wikimedia Commons: [Surf (24082146754).jpg](https://commons.wikimedia.org/wiki/File:Surf_(24082146754).jpg)
+- Author: Papa Pic
+- License: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The file page uses `{{cc-zero}}`, and FlickreviewR 2 marked the Flickr upload `cc-zero`.
+- Local files: `images/joaquina-surf-640.webp`, `images/joaquina-surf-1200.webp`, `images/joaquina-surf-1600.webp`
+- Used in the Joaquina Beach guide, after the paragraph on the beach's surfing history.
+
+- What it shows: two people sandboarding on the dunes at Praia da Joaquina, Florianópolis.
+- File on Wikimedia Commons: [Floripa 12 2014 Joaquina 964.JPG](https://commons.wikimedia.org/wiki/File:Floripa_12_2014_Joaquina_964.JPG)
+- Author: Mariordo (Mario Roberto Duran Ortiz)
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The file page uses `{{self|cc-by-sa-4.0}}`.
+- Local files: `images/joaquina-sandboard-640.webp`, `images/joaquina-sandboard-1200.webp`, `images/joaquina-sandboard-1600.webp`
+- Used in the Joaquina Beach guide, after the paragraph on the dunes and sandboarding.
+
 ## Balneário Piçarras
 
 - What it shows: an aerial view of the seafront at Praia de Piçarras da Barra Sul, Balneário Piçarras.
