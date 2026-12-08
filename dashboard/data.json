@@ -1,11 +1,11 @@
 {
  "esquema": 1,
  "sitio": "https://pabloyluisagarcia.com",
- "actualizado": "2026-12-07T09:20:00-03:00",
- "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 6 de diciembre (último día completo). Los datos de Search Console llegan hasta el 5 de diciembre, porque Google los publica con 2 o 3 días de demora; el 6 todavía no estaba disponible. El estado del mapa del sitio (sitemap) es el consultado hoy.",
+ "actualizado": "2026-12-08T09:20:00-03:00",
+ "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 7 de diciembre (último día completo). Los datos de Search Console llegan hasta el 6 de diciembre, porque Google los publica con 2 o 3 días de demora; el 7 todavía no estaba disponible. El estado del mapa del sitio (sitemap) es el consultado hoy.",
  "periodo": {
   "desde": "2026-11-23",
-  "hasta": "2026-12-06"
+  "hasta": "2026-12-07"
  },
  "resumen": {
   "hoy": {
@@ -14,19 +14,19 @@
    "nota": "Hoy todavía no hay datos: Google Analytics tarda unas horas en mostrarlos."
   },
   "ayer": {
-   "usuarios": 1,
-   "sesiones": 1
+   "usuarios": 0,
+   "sesiones": 0
   },
   "ultimos7": {
-   "usuarios": 8,
-   "sesiones": 13,
-   "paginas_vistas": 15
+   "usuarios": 7,
+   "sesiones": 12,
+   "paginas_vistas": 14
   },
   "anteriores7": {
-   "usuarios": 11,
-   "sesiones": 20,
-   "paginas_vistas": 27,
-   "nota": "Compara el 30 nov–6 dic contra el 23–29 nov. Ambas semanas están completas."
+   "usuarios": 9,
+   "sesiones": 14,
+   "paginas_vistas": 17,
+   "nota": "Compara el 1–7 dic contra el 24–30 nov. Ambas semanas están completas."
   },
   "total": {
    "usuarios": 16,
@@ -40,10 +40,10 @@
   },
   "google": {
    "clics": 1,
-   "impresiones": 16,
-   "ctr": 0.063,
-   "posicion_media": 43.9,
-   "nota": "Datos de Search Console del 23 nov al 5 dic."
+   "impresiones": 17,
+   "ctr": 0.059,
+   "posicion_media": 43.8,
+   "nota": "Datos de Search Console del 23 nov al 6 dic."
   }
  },
  "visitas_por_dia": [
@@ -144,6 +144,13 @@
    "sesiones": 1,
    "paginas_vistas": 1,
    "usuarios_nuevos": 0
+  },
+  {
+   "fecha": "2026-12-07",
+   "usuarios": 0,
+   "sesiones": 0,
+   "paginas_vistas": 0,
+   "usuarios_nuevos": 0
   }
  ],
  "fuentes": [
@@ -241,6 +248,13 @@
    "vistas": 1,
    "usuarios": 1,
    "segundos_activos": 20
+  },
+  {
+   "ruta": "/blog/north-america/belize/",
+   "nombre": "Blog: Belice",
+   "vistas": 1,
+   "usuarios": 1,
+   "segundos_activos": 9
   }
  ],
  "clics_salientes": [
@@ -345,6 +359,11 @@
     "fecha": "2026-12-05",
     "clics": 0,
     "impresiones": 1
+   },
+   {
+    "fecha": "2026-12-06",
+    "clics": 0,
+    "impresiones": 1
    }
   ],
   "consultas": [
@@ -407,6 +426,12 @@
     "impresiones": 1,
     "clics": 0,
     "posicion": 69
+   },
+   {
+    "texto": "barranquilla colômbia",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 41
    }
   ],
   "paginas": [
@@ -469,6 +494,12 @@
     "impresiones": 1,
     "clics": 0,
     "posicion": 59
+   },
+   {
+    "ruta": "/blog/south-america/colombia/barranquilla/",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 41
    }
   ],
   "paises": [
@@ -483,13 +514,18 @@
     "clics": 1
    },
    {
+    "nombre": "Australia",
+    "impresiones": 2,
+    "clics": 0
+   },
+   {
     "nombre": "Canadá",
     "impresiones": 2,
     "clics": 0
    },
    {
-    "nombre": "Otros (7 países)",
-    "impresiones": 7,
+    "nombre": "Otros (6 países)",
+    "impresiones": 6,
     "clics": 0
    }
   ]
@@ -499,21 +535,21 @@
    "nombre": "Posts de videos de turismo",
    "estado": "amarillo",
    "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
-   "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 6 dic).",
+   "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 7 dic).",
    "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
   },
   {
    "nombre": "Links de afiliado ParksNet",
    "estado": "sin_datos",
    "que_es": "Links en los posts del Acuario Oceánico, Space Adventure y el tour de Balneario Camboriú.",
-   "dato": "0 clics a ParksNet hasta el 6 dic, porque todavía nadie visitó esos posts.",
+   "dato": "0 clics a ParksNet hasta el 7 dic, porque todavía nadie visitó esos posts.",
    "lectura": "Ya se puede medir: Google Analytics registra los clics que salen del sitio. Se ve en este tablero."
   },
   {
    "nombre": "SEO de inicio y guías",
    "estado": "amarillo",
    "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
-   "dato": "16 apariciones en Google y 1 clic entre el 23 nov y el 5 dic. El inicio aparece en la posición 41.",
+   "dato": "17 apariciones en Google y 1 clic entre el 23 nov y el 6 dic. El inicio aparece en la posición 41,5.",
    "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos con 4 visitantes (lo mejor del sitio)."
   },
   {
