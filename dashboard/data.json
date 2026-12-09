@@ -1,11 +1,11 @@
 {
  "esquema": 1,
  "sitio": "https://pabloyluisagarcia.com",
- "actualizado": "2026-12-08T09:20:00-03:00",
- "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 7 de diciembre (último día completo). Los datos de Search Console llegan hasta el 6 de diciembre, porque Google los publica con 2 o 3 días de demora; el 7 todavía no estaba disponible. El estado del mapa del sitio (sitemap) es el consultado hoy.",
+ "actualizado": "2026-12-09T09:20:00-03:00",
+ "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 8 de diciembre (último día completo). Los datos de Search Console llegan hasta el 7 de diciembre, porque Google los publica con 2 o 3 días de demora; el 8 todavía no estaba disponible. El estado del mapa del sitio (sitemap) es el consultado hoy.",
  "periodo": {
   "desde": "2026-11-23",
-  "hasta": "2026-12-07"
+  "hasta": "2026-12-08"
  },
  "resumen": {
   "hoy": {
@@ -14,36 +14,36 @@
    "nota": "Hoy todavía no hay datos: Google Analytics tarda unas horas en mostrarlos."
   },
   "ayer": {
-   "usuarios": 0,
-   "sesiones": 0
+   "usuarios": 1,
+   "sesiones": 2
   },
   "ultimos7": {
-   "usuarios": 7,
+   "usuarios": 6,
    "sesiones": 12,
    "paginas_vistas": 14
   },
   "anteriores7": {
-   "usuarios": 9,
-   "sesiones": 14,
-   "paginas_vistas": 17,
-   "nota": "Compara el 1–7 dic contra el 24–30 nov. Ambas semanas están completas."
+   "usuarios": 5,
+   "sesiones": 9,
+   "paginas_vistas": 10,
+   "nota": "Compara el 2–8 dic contra el 25 nov–1 dic. Ambas semanas están completas."
   },
   "total": {
    "usuarios": 16,
-   "sesiones": 33,
-   "paginas_vistas": 42,
+   "sesiones": 35,
+   "paginas_vistas": 44,
    "usuarios_nuevos": 15,
-   "tasa_interaccion": 0.48,
-   "rebote": 0.52,
-   "duracion_media_seg": 135,
-   "tiempo_activo_seg": 740
+   "tasa_interaccion": 0.49,
+   "rebote": 0.51,
+   "duracion_media_seg": 128,
+   "tiempo_activo_seg": 746
   },
   "google": {
    "clics": 1,
-   "impresiones": 17,
-   "ctr": 0.059,
-   "posicion_media": 43.8,
-   "nota": "Datos de Search Console del 23 nov al 6 dic."
+   "impresiones": 19,
+   "ctr": 0.053,
+   "posicion_media": 44.2,
+   "nota": "Datos de Search Console del 23 nov al 7 dic."
   }
  },
  "visitas_por_dia": [
@@ -151,13 +151,20 @@
    "sesiones": 0,
    "paginas_vistas": 0,
    "usuarios_nuevos": 0
+  },
+  {
+   "fecha": "2026-12-08",
+   "usuarios": 1,
+   "sesiones": 2,
+   "paginas_vistas": 2,
+   "usuarios_nuevos": 0
   }
  ],
  "fuentes": [
   {
    "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
    "clave": "direct",
-   "sesiones": 31,
+   "sesiones": 33,
    "usuarios": 15
   },
   {
@@ -192,8 +199,8 @@
   },
   {
    "nombre": "Estados Unidos",
-   "usuarios": 2,
-   "sesiones": 2
+   "usuarios": 3,
+   "sesiones": 4
   },
   {
    "nombre": "Hong Kong",
@@ -205,7 +212,7 @@
   {
    "nombre": "Celular",
    "usuarios": 13,
-   "sesiones": 29
+   "sesiones": 31
   },
   {
    "nombre": "Computadora",
@@ -222,18 +229,18 @@
    "segundos_activos": 419
   },
   {
+   "ruta": "/blog/",
+   "nombre": "Blog (portada)",
+   "vistas": 6,
+   "usuarios": 4,
+   "segundos_activos": 29
+  },
+  {
    "ruta": "/guides/santa-catarina/",
    "nombre": "Guía de Santa Catarina",
    "vistas": 5,
    "usuarios": 4,
    "segundos_activos": 245
-  },
-  {
-   "ruta": "/blog/",
-   "nombre": "Blog (portada)",
-   "vistas": 4,
-   "usuarios": 3,
-   "segundos_activos": 23
   },
   {
    "ruta": "/no-such-page",
@@ -364,6 +371,11 @@
     "fecha": "2026-12-06",
     "clics": 0,
     "impresiones": 1
+   },
+   {
+    "fecha": "2026-12-07",
+    "clics": 0,
+    "impresiones": 2
    }
   ],
   "consultas": [
@@ -428,6 +440,12 @@
     "posicion": 69
    },
    {
+    "texto": "ecuador in south america",
+    "impresiones": 1,
+    "clics": 0,
+    "posicion": 87
+   },
+   {
     "texto": "barranquilla colômbia",
     "impresiones": 1,
     "clics": 0,
@@ -458,6 +476,12 @@
     "impresiones": 2,
     "clics": 0,
     "posicion": 40
+   },
+   {
+    "ruta": "/blog/south-america/ecuador/",
+    "impresiones": 2,
+    "clics": 0,
+    "posicion": 47.5
    },
    {
     "ruta": "/blog/",
@@ -505,7 +529,7 @@
   "paises": [
    {
     "nombre": "Estados Unidos",
-    "impresiones": 5,
+    "impresiones": 6,
     "clics": 0
    },
    {
@@ -524,8 +548,8 @@
     "clics": 0
    },
    {
-    "nombre": "Otros (6 países)",
-    "impresiones": 6,
+    "nombre": "Otros (7 países)",
+    "impresiones": 7,
     "clics": 0
    }
   ]
@@ -535,28 +559,28 @@
    "nombre": "Posts de videos de turismo",
    "estado": "amarillo",
    "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
-   "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 7 dic).",
+   "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 8 dic).",
    "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
   },
   {
    "nombre": "Links de afiliado ParksNet",
    "estado": "sin_datos",
    "que_es": "Links en los posts del Acuario Oceánico, Space Adventure y el tour de Balneario Camboriú.",
-   "dato": "0 clics a ParksNet hasta el 7 dic, porque todavía nadie visitó esos posts.",
+   "dato": "0 clics a ParksNet hasta el 8 dic, porque todavía nadie visitó esos posts.",
    "lectura": "Ya se puede medir: Google Analytics registra los clics que salen del sitio. Se ve en este tablero."
   },
   {
    "nombre": "SEO de inicio y guías",
    "estado": "amarillo",
    "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
-   "dato": "17 apariciones en Google y 1 clic entre el 23 nov y el 6 dic. El inicio aparece en la posición 41,5.",
+   "dato": "19 apariciones en Google y 1 clic entre el 23 nov y el 7 dic. El inicio aparece en la posición 41,5.",
    "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos con 4 visitantes (lo mejor del sitio)."
   },
   {
    "nombre": "Mapa del sitio (sitemap)",
    "estado": "verde",
-   "que_es": "Lista de 80 páginas reenviada a Google el 1 de diciembre.",
-   "dato": "Google lo leyó por última vez el 4 dic sin errores ni avisos. 0 de 80 páginas figuran indexadas por ahora.",
+   "que_es": "Lista de 81 páginas, reenviada a Google el 8 de diciembre.",
+   "dato": "Google lo leyó por última vez el 8 dic sin errores ni avisos. 0 de 81 páginas figuran indexadas por ahora.",
    "lectura": "Bien hecho. La indexación de las páginas nuevas puede tardar varios días."
   }
  ],
@@ -564,7 +588,7 @@
   {
    "prioridad": 1,
    "titulo": "Poné el link de cada post en la descripción de su video de YouTube",
-   "por_que": "Hoy 31 de 33 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
+   "por_que": "Hoy 33 de 35 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
    "impacto": "Alto"
   },
   {
