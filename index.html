@@ -798,6 +798,38 @@
       font-weight: 400;
     }
 
+    /* Travel With Us only. Same photo lift and letter treatment as the blog
+       (blog/blog.css): no scrim, saturate/contrast on the photo, readability
+       from text-shadow. Tickets cards keep the shared gradient above. */
+    #travel .destination-card img {
+      filter: saturate(1.1) contrast(1.05);
+    }
+
+    #travel .destination-card-overlay {
+      background: none;
+    }
+
+    #travel .destination-card-overlay h3 {
+      color: #fff;
+      line-height: normal;
+      margin-top: 0;
+      text-shadow:
+        0 0 2px rgba(0, 0, 0, 0.85),
+        0 1px 2px rgba(0, 0, 0, 0.75),
+        0 0 8px rgba(0, 0, 0, 0.55),
+        0 0 16px rgba(0, 0, 0, 0.32);
+    }
+
+    #travel .destination-card-overlay span {
+      color: #fff;
+      font-weight: 500;
+      text-shadow:
+        0 0 2px rgba(0, 0, 0, 1),
+        0 1px 3px rgba(0, 0, 0, 0.9),
+        0 0 7px rgba(0, 0, 0, 0.75),
+        0 0 12px rgba(0, 0, 0, 0.48);
+    }
+
     .dest-tag {
       position: absolute;
       top: 16px;
@@ -843,12 +875,13 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      filter: saturate(1.1) contrast(1.05);
     }
 
     .dest-panel-hero-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.55) 100%);
+      background: none;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -858,15 +891,28 @@
     }
 
     .dest-panel-hero-overlay h2 {
-      color: #f5f5f7;
+      color: #fff;
       font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
       margin-bottom: 8px;
+      text-shadow:
+        0 0 2px rgba(0, 0, 0, 0.8),
+        0 1px 3px rgba(0, 0, 0, 0.7),
+        0 0 12px rgba(0, 0, 0, 0.5),
+        0 0 22px rgba(0, 0, 0, 0.28);
     }
 
     .dest-panel-hero-overlay p {
-      color: rgba(255,255,255,0.75);
+      color: #fff;
       font-size: 16px;
-      text-shadow: none;
+      font-weight: 500;
+      text-shadow:
+        0 0 2px rgba(0, 0, 0, 1),
+        0 1px 3px rgba(0, 0, 0, 0.9),
+        0 0 8px rgba(0, 0, 0, 0.75),
+        0 0 16px rgba(0, 0, 0, 0.5);
     }
 
     .dest-panel-back {
@@ -929,6 +975,7 @@
       object-fit: cover;
       display: block;
       flex-shrink: 0;
+      filter: saturate(1.1) contrast(1.05);
     }
 
     .tour-card-body {
