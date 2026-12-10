@@ -1,11 +1,11 @@
 {
  "esquema": 1,
  "sitio": "https://pabloyluisagarcia.com",
- "actualizado": "2026-12-09T09:20:00-03:00",
- "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 8 de diciembre (último día completo). Los datos de Search Console llegan hasta el 7 de diciembre, porque Google los publica con 2 o 3 días de demora; el 8 todavía no estaba disponible. El estado del mapa del sitio (sitemap) es el consultado hoy.",
+ "actualizado": "2026-12-10T09:30:00-03:00",
+ "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 9 de diciembre (último día completo). Los datos de Search Console llegan hasta el 7 de diciembre, porque Google los publica con 2 o 3 días de demora. El estado del mapa del sitio (sitemap) y el texto de las estrategias y recomendaciones son los de la última revisión (9 dic); los números de abajo se actualizaron hoy.",
  "periodo": {
   "desde": "2026-11-23",
-  "hasta": "2026-12-08"
+  "hasta": "2026-12-09"
  },
  "resumen": {
   "hoy": {
@@ -14,29 +14,30 @@
    "nota": "Hoy todavía no hay datos: Google Analytics tarda unas horas en mostrarlos."
   },
   "ayer": {
-   "usuarios": 1,
-   "sesiones": 2
+   "usuarios": 2,
+   "sesiones": 3
   },
   "ultimos7": {
-   "usuarios": 6,
-   "sesiones": 12,
-   "paginas_vistas": 14
+   "usuarios": 5,
+   "sesiones": 13,
+   "paginas_vistas": 18,
+   "nota": "3–9 dic."
   },
   "anteriores7": {
    "usuarios": 5,
    "sesiones": 9,
    "paginas_vistas": 10,
-   "nota": "Compara el 2–8 dic contra el 25 nov–1 dic. Ambas semanas están completas."
+   "nota": "Compara el 3–9 dic contra el 26 nov–2 dic. Ambas semanas están completas."
   },
   "total": {
-   "usuarios": 16,
-   "sesiones": 35,
-   "paginas_vistas": 44,
-   "usuarios_nuevos": 15,
-   "tasa_interaccion": 0.49,
-   "rebote": 0.51,
-   "duracion_media_seg": 128,
-   "tiempo_activo_seg": 746
+   "usuarios": 18,
+   "sesiones": 38,
+   "paginas_vistas": 50,
+   "usuarios_nuevos": 17,
+   "tasa_interaccion": 0.47,
+   "rebote": 0.53,
+   "duracion_media_seg": 119,
+   "tiempo_activo_seg": 774
   },
   "google": {
    "clics": 1,
@@ -56,14 +57,14 @@
   },
   {
    "fecha": "2026-11-24",
-   "usuarios": 5,
+   "usuarios": 4,
    "sesiones": 7,
    "paginas_vistas": 9,
    "usuarios_nuevos": 4
   },
   {
    "fecha": "2026-11-25",
-   "usuarios": 2,
+   "usuarios": 1,
    "sesiones": 2,
    "paginas_vistas": 2,
    "usuarios_nuevos": 1
@@ -77,7 +78,7 @@
   },
   {
    "fecha": "2026-11-27",
-   "usuarios": 1,
+   "usuarios": 0,
    "sesiones": 1,
    "paginas_vistas": 1,
    "usuarios_nuevos": 0
@@ -133,14 +134,14 @@
   },
   {
    "fecha": "2026-12-05",
-   "usuarios": 4,
+   "usuarios": 2,
    "sesiones": 5,
    "paginas_vistas": 4,
    "usuarios_nuevos": 1
   },
   {
    "fecha": "2026-12-06",
-   "usuarios": 1,
+   "usuarios": 0,
    "sesiones": 1,
    "paginas_vistas": 1,
    "usuarios_nuevos": 0
@@ -158,14 +159,21 @@
    "sesiones": 2,
    "paginas_vistas": 2,
    "usuarios_nuevos": 0
+  },
+  {
+   "fecha": "2026-12-09",
+   "usuarios": 2,
+   "sesiones": 3,
+   "paginas_vistas": 6,
+   "usuarios_nuevos": 2
   }
  ],
  "fuentes": [
   {
    "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
    "clave": "direct",
-   "sesiones": 33,
-   "usuarios": 15
+   "sesiones": 36,
+   "usuarios": 17
   },
   {
    "nombre": "Google (búsqueda orgánica)",
@@ -200,7 +208,12 @@
   {
    "nombre": "Estados Unidos",
    "usuarios": 3,
-   "sesiones": 4
+   "sesiones": 5
+  },
+  {
+   "nombre": "España",
+   "usuarios": 2,
+   "sesiones": 2
   },
   {
    "nombre": "Hong Kong",
@@ -211,8 +224,8 @@
  "dispositivos": [
   {
    "nombre": "Celular",
-   "usuarios": 13,
-   "sesiones": 31
+   "usuarios": 15,
+   "sesiones": 34
   },
   {
    "nombre": "Computadora",
@@ -231,15 +244,15 @@
   {
    "ruta": "/blog/",
    "nombre": "Blog (portada)",
-   "vistas": 6,
-   "usuarios": 4,
-   "segundos_activos": 29
+   "vistas": 9,
+   "usuarios": 6,
+   "segundos_activos": 38
   },
   {
    "ruta": "/guides/santa-catarina/",
    "nombre": "Guía de Santa Catarina",
    "vistas": 5,
-   "usuarios": 4,
+   "usuarios": 3,
    "segundos_activos": 245
   },
   {
