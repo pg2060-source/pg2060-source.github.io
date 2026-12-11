@@ -1,641 +1,692 @@
 {
- "esquema": 1,
- "sitio": "https://pabloyluisagarcia.com",
- "actualizado": "2026-12-10T09:30:00-03:00",
- "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 9 de diciembre (último día completo). Los datos de Search Console llegan hasta el 7 de diciembre, porque Google los publica con 2 o 3 días de demora. El estado del mapa del sitio (sitemap) y el texto de las estrategias y recomendaciones son los de la última revisión (9 dic); los números de abajo se actualizaron hoy.",
- "periodo": {
-  "desde": "2026-11-23",
-  "hasta": "2026-12-09"
- },
- "resumen": {
-  "hoy": {
-   "usuarios": null,
-   "sesiones": null,
-   "nota": "Hoy todavía no hay datos: Google Analytics tarda unas horas en mostrarlos."
+  "esquema": 1,
+  "sitio": "https://pabloyluisagarcia.com",
+  "actualizado": "2026-12-11T09:15:00-03:00",
+  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 10 de diciembre (último día completo). Los datos de Search Console llegan hasta el 9 de diciembre, porque Google los publica con 2 o 3 días de demora. El estado del mapa del sitio (sitemap) y el texto de las estrategias y recomendaciones son los de la última revisión (9 dic); los números de arriba se actualizaron hoy.",
+  "periodo": {
+    "desde": "2026-11-23",
+    "hasta": "2026-12-10"
   },
-  "ayer": {
-   "usuarios": 2,
-   "sesiones": 3
+  "resumen": {
+    "hoy": {
+      "usuarios": null,
+      "sesiones": null,
+      "nota": "Hoy todavía no hay datos: Google Analytics tarda unas horas en mostrarlos."
+    },
+    "ayer": {
+      "usuarios": 0,
+      "sesiones": 2
+    },
+    "ultimos7": {
+      "usuarios": 5,
+      "sesiones": 15,
+      "paginas_vistas": 20,
+      "nota": "4–10 dic."
+    },
+    "anteriores7": {
+      "usuarios": 4,
+      "sesiones": 6,
+      "paginas_vistas": 6,
+      "nota": "Compara el 4–10 dic contra el 27 nov–3 dic. Ambas semanas están completas."
+    },
+    "total": {
+      "usuarios": 18,
+      "sesiones": 40,
+      "paginas_vistas": 52,
+      "usuarios_nuevos": 17,
+      "tasa_interaccion": 0.45,
+      "rebote": 0.55,
+      "duracion_media_seg": 113,
+      "tiempo_activo_seg": 774
+    },
+    "google": {
+      "clics": 2,
+      "impresiones": 25,
+      "ctr": 0.08,
+      "posicion_media": 42.3,
+      "nota": "Datos de Search Console del 23 nov al 9 dic."
+    }
   },
-  "ultimos7": {
-   "usuarios": 5,
-   "sesiones": 13,
-   "paginas_vistas": 18,
-   "nota": "3–9 dic."
-  },
-  "anteriores7": {
-   "usuarios": 5,
-   "sesiones": 9,
-   "paginas_vistas": 10,
-   "nota": "Compara el 3–9 dic contra el 26 nov–2 dic. Ambas semanas están completas."
-  },
-  "total": {
-   "usuarios": 18,
-   "sesiones": 38,
-   "paginas_vistas": 50,
-   "usuarios_nuevos": 17,
-   "tasa_interaccion": 0.47,
-   "rebote": 0.53,
-   "duracion_media_seg": 119,
-   "tiempo_activo_seg": 774
-  },
-  "google": {
-   "clics": 1,
-   "impresiones": 19,
-   "ctr": 0.053,
-   "posicion_media": 44.2,
-   "nota": "Datos de Search Console del 23 nov al 7 dic."
-  }
- },
- "visitas_por_dia": [
-  {
-   "fecha": "2026-11-23",
-   "usuarios": 5,
-   "sesiones": 7,
-   "paginas_vistas": 11,
-   "usuarios_nuevos": 4
-  },
-  {
-   "fecha": "2026-11-24",
-   "usuarios": 4,
-   "sesiones": 7,
-   "paginas_vistas": 9,
-   "usuarios_nuevos": 4
-  },
-  {
-   "fecha": "2026-11-25",
-   "usuarios": 1,
-   "sesiones": 2,
-   "paginas_vistas": 2,
-   "usuarios_nuevos": 1
-  },
-  {
-   "fecha": "2026-11-26",
-   "usuarios": 2,
-   "sesiones": 3,
-   "paginas_vistas": 4,
-   "usuarios_nuevos": 1
-  },
-  {
-   "fecha": "2026-11-27",
-   "usuarios": 0,
-   "sesiones": 1,
-   "paginas_vistas": 1,
-   "usuarios_nuevos": 0
-  },
-  {
-   "fecha": "2026-11-28",
-   "usuarios": 0,
-   "sesiones": 0,
-   "paginas_vistas": 0,
-   "usuarios_nuevos": 0
-  },
-  {
-   "fecha": "2026-11-29",
-   "usuarios": 0,
-   "sesiones": 0,
-   "paginas_vistas": 0,
-   "usuarios_nuevos": 0
-  },
-  {
-   "fecha": "2026-11-30",
-   "usuarios": 1,
-   "sesiones": 1,
-   "paginas_vistas": 1,
-   "usuarios_nuevos": 1
-  },
-  {
-   "fecha": "2026-12-01",
-   "usuarios": 1,
-   "sesiones": 2,
-   "paginas_vistas": 2,
-   "usuarios_nuevos": 0
-  },
-  {
-   "fecha": "2026-12-02",
-   "usuarios": 2,
-   "sesiones": 2,
-   "paginas_vistas": 2,
-   "usuarios_nuevos": 2
-  },
-  {
-   "fecha": "2026-12-03",
-   "usuarios": 0,
-   "sesiones": 0,
-   "paginas_vistas": 0,
-   "usuarios_nuevos": 0
-  },
-  {
-   "fecha": "2026-12-04",
-   "usuarios": 1,
-   "sesiones": 2,
-   "paginas_vistas": 5,
-   "usuarios_nuevos": 1
-  },
-  {
-   "fecha": "2026-12-05",
-   "usuarios": 2,
-   "sesiones": 5,
-   "paginas_vistas": 4,
-   "usuarios_nuevos": 1
-  },
-  {
-   "fecha": "2026-12-06",
-   "usuarios": 0,
-   "sesiones": 1,
-   "paginas_vistas": 1,
-   "usuarios_nuevos": 0
-  },
-  {
-   "fecha": "2026-12-07",
-   "usuarios": 0,
-   "sesiones": 0,
-   "paginas_vistas": 0,
-   "usuarios_nuevos": 0
-  },
-  {
-   "fecha": "2026-12-08",
-   "usuarios": 1,
-   "sesiones": 2,
-   "paginas_vistas": 2,
-   "usuarios_nuevos": 0
-  },
-  {
-   "fecha": "2026-12-09",
-   "usuarios": 2,
-   "sesiones": 3,
-   "paginas_vistas": 6,
-   "usuarios_nuevos": 2
-  }
- ],
- "fuentes": [
-  {
-   "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
-   "clave": "direct",
-   "sesiones": 36,
-   "usuarios": 17
-  },
-  {
-   "nombre": "Google (búsqueda orgánica)",
-   "clave": "organic",
-   "sesiones": 2,
-   "usuarios": 1
-  },
-  {
-   "nombre": "YouTube / redes",
-   "clave": "social",
-   "sesiones": 0,
-   "usuarios": 0
-  },
-  {
-   "nombre": "Otros sitios (referidos)",
-   "clave": "referral",
-   "sesiones": 0,
-   "usuarios": 0
-  }
- ],
- "paises": [
-  {
-   "nombre": "Brasil",
-   "usuarios": 10,
-   "sesiones": 23
-  },
-  {
-   "nombre": "Colombia",
-   "usuarios": 3,
-   "sesiones": 7
-  },
-  {
-   "nombre": "Estados Unidos",
-   "usuarios": 3,
-   "sesiones": 5
-  },
-  {
-   "nombre": "España",
-   "usuarios": 2,
-   "sesiones": 2
-  },
-  {
-   "nombre": "Hong Kong",
-   "usuarios": 1,
-   "sesiones": 1
-  }
- ],
- "dispositivos": [
-  {
-   "nombre": "Celular",
-   "usuarios": 15,
-   "sesiones": 34
-  },
-  {
-   "nombre": "Computadora",
-   "usuarios": 3,
-   "sesiones": 4
-  }
- ],
- "paginas_top": [
-  {
-   "ruta": "/",
-   "nombre": "Inicio",
-   "vistas": 29,
-   "usuarios": 14,
-   "segundos_activos": 419
-  },
-  {
-   "ruta": "/blog/",
-   "nombre": "Blog (portada)",
-   "vistas": 9,
-   "usuarios": 6,
-   "segundos_activos": 38
-  },
-  {
-   "ruta": "/guides/santa-catarina/",
-   "nombre": "Guía de Santa Catarina",
-   "vistas": 5,
-   "usuarios": 3,
-   "segundos_activos": 245
-  },
-  {
-   "ruta": "/no-such-page",
-   "nombre": "Página que no existe (error 404, seguramente una prueba)",
-   "vistas": 2,
-   "usuarios": 1,
-   "segundos_activos": 24
-  },
-  {
-   "ruta": "/blog/africa/",
-   "nombre": "Blog: África",
-   "vistas": 1,
-   "usuarios": 1,
-   "segundos_activos": 20
-  },
-  {
-   "ruta": "/blog/north-america/belize/",
-   "nombre": "Blog: Belice",
-   "vistas": 1,
-   "usuarios": 1,
-   "segundos_activos": 9
-  }
- ],
- "clics_salientes": [
-  {
-   "destino": "Canal de YouTube de turismo/Rock Island (videos)",
-   "clics": 5
-  },
-  {
-   "destino": "Instagram",
-   "clics": 2
-  },
-  {
-   "destino": "Spotify",
-   "clics": 1
-  },
-  {
-   "destino": "GetYourGuide (tour)",
-   "clics": 1
-  },
-  {
-   "destino": "ParksNet (afiliado)",
-   "clics": 0
-  }
- ],
- "eventos_clave": [
-  {
-   "nombre": "Pidieron la guía de Santa Catarina (formulario enviado)",
-   "cantidad": 2
-  },
-  {
-   "nombre": "Hicieron clic en la guía desde el inicio",
-   "cantidad": 2
-  },
-  {
-   "nombre": "Clic en botón de la guía",
-   "cantidad": 2
-  }
- ],
- "busquedas_google": {
-  "por_dia": [
-   {
-    "fecha": "2026-11-23",
-    "clics": 0,
-    "impresiones": 0
-   },
-   {
-    "fecha": "2026-11-24",
-    "clics": 0,
-    "impresiones": 0
-   },
-   {
-    "fecha": "2026-11-25",
-    "clics": 0,
-    "impresiones": 0
-   },
-   {
-    "fecha": "2026-11-26",
-    "clics": 1,
-    "impresiones": 2
-   },
-   {
-    "fecha": "2026-11-27",
-    "clics": 0,
-    "impresiones": 2
-   },
-   {
-    "fecha": "2026-11-28",
-    "clics": 0,
-    "impresiones": 3
-   },
-   {
-    "fecha": "2026-11-29",
-    "clics": 0,
-    "impresiones": 1
-   },
-   {
-    "fecha": "2026-11-30",
-    "clics": 0,
-    "impresiones": 2
-   },
-   {
-    "fecha": "2026-12-01",
-    "clics": 0,
-    "impresiones": 3
-   },
-   {
-    "fecha": "2026-12-02",
-    "clics": 0,
-    "impresiones": 1
-   },
-   {
-    "fecha": "2026-12-03",
-    "clics": 0,
-    "impresiones": 1
-   },
-   {
-    "fecha": "2026-12-04",
-    "clics": 0,
-    "impresiones": 0
-   },
-   {
-    "fecha": "2026-12-05",
-    "clics": 0,
-    "impresiones": 1
-   },
-   {
-    "fecha": "2026-12-06",
-    "clics": 0,
-    "impresiones": 1
-   },
-   {
-    "fecha": "2026-12-07",
-    "clics": 0,
-    "impresiones": 2
-   }
+  "visitas_por_dia": [
+    {
+      "fecha": "2026-11-23",
+      "usuarios": 5,
+      "sesiones": 7,
+      "paginas_vistas": 11,
+      "usuarios_nuevos": 4
+    },
+    {
+      "fecha": "2026-11-24",
+      "usuarios": 4,
+      "sesiones": 7,
+      "paginas_vistas": 9,
+      "usuarios_nuevos": 4
+    },
+    {
+      "fecha": "2026-11-25",
+      "usuarios": 1,
+      "sesiones": 2,
+      "paginas_vistas": 2,
+      "usuarios_nuevos": 1
+    },
+    {
+      "fecha": "2026-11-26",
+      "usuarios": 2,
+      "sesiones": 3,
+      "paginas_vistas": 4,
+      "usuarios_nuevos": 1
+    },
+    {
+      "fecha": "2026-11-27",
+      "usuarios": 0,
+      "sesiones": 1,
+      "paginas_vistas": 1,
+      "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-11-28",
+      "usuarios": 0,
+      "sesiones": 0,
+      "paginas_vistas": 0,
+      "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-11-29",
+      "usuarios": 0,
+      "sesiones": 0,
+      "paginas_vistas": 0,
+      "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-11-30",
+      "usuarios": 1,
+      "sesiones": 1,
+      "paginas_vistas": 1,
+      "usuarios_nuevos": 1
+    },
+    {
+      "fecha": "2026-12-01",
+      "usuarios": 1,
+      "sesiones": 2,
+      "paginas_vistas": 2,
+      "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-02",
+      "usuarios": 2,
+      "sesiones": 2,
+      "paginas_vistas": 2,
+      "usuarios_nuevos": 2
+    },
+    {
+      "fecha": "2026-12-03",
+      "usuarios": 0,
+      "sesiones": 0,
+      "paginas_vistas": 0,
+      "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-04",
+      "usuarios": 1,
+      "sesiones": 2,
+      "paginas_vistas": 5,
+      "usuarios_nuevos": 1
+    },
+    {
+      "fecha": "2026-12-05",
+      "usuarios": 2,
+      "sesiones": 5,
+      "paginas_vistas": 4,
+      "usuarios_nuevos": 1
+    },
+    {
+      "fecha": "2026-12-06",
+      "usuarios": 0,
+      "sesiones": 1,
+      "paginas_vistas": 1,
+      "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-07",
+      "usuarios": 0,
+      "sesiones": 0,
+      "paginas_vistas": 0,
+      "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-08",
+      "usuarios": 1,
+      "sesiones": 2,
+      "paginas_vistas": 2,
+      "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-09",
+      "usuarios": 2,
+      "sesiones": 3,
+      "paginas_vistas": 6,
+      "usuarios_nuevos": 2
+    },
+    {
+      "fecha": "2026-12-10",
+      "usuarios": 0,
+      "sesiones": 2,
+      "paginas_vistas": 2,
+      "usuarios_nuevos": 0
+    }
   ],
-  "consultas": [
-   {
-    "texto": "santa marta colombia",
-    "impresiones": 2,
-    "clics": 0,
-    "posicion": 32.5
-   },
-   {
-    "texto": "villa de leyva",
-    "impresiones": 2,
-    "clics": 0,
-    "posicion": 11.5
-   },
-   {
-    "texto": "villa de leyva colombia",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 91
-   },
-   {
-    "texto": "santa marta colombie",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 92
-   },
-   {
-    "texto": "uruguay latin america",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 11
-   },
-   {
-    "texto": "south america suriname",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 52
-   },
-   {
-    "texto": "brazil south america",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 58
-   },
-   {
-    "texto": "antigua and barbuda north america",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 82
-   },
-   {
-    "texto": "pablo and luis",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 82
-   },
-   {
-    "texto": "uruguagio",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 69
-   },
-   {
-    "texto": "ecuador in south america",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 87
-   },
-   {
-    "texto": "barranquilla colômbia",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 41
-   }
-  ],
-  "paginas": [
-   {
-    "ruta": "/",
-    "impresiones": 2,
-    "clics": 1,
-    "posicion": 41.5
-   },
-   {
-    "ruta": "/blog/south-america/colombia/santa-marta/",
-    "impresiones": 3,
-    "clics": 0,
-    "posicion": 52.3
-   },
-   {
-    "ruta": "/blog/south-america/colombia/villa-de-leyva/",
-    "impresiones": 3,
-    "clics": 0,
-    "posicion": 38
-   },
-   {
-    "ruta": "/blog/south-america/uruguay/",
-    "impresiones": 2,
-    "clics": 0,
-    "posicion": 40
-   },
-   {
-    "ruta": "/blog/south-america/ecuador/",
-    "impresiones": 2,
-    "clics": 0,
-    "posicion": 47.5
-   },
-   {
-    "ruta": "/blog/",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 8
-   },
-   {
-    "ruta": "/blog/south-america/brazil/",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 58
-   },
-   {
-    "ruta": "/blog/south-america/brazil/rio-de-janeiro/",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 10
-   },
-   {
-    "ruta": "/blog/south-america/suriname/",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 52
-   },
-   {
-    "ruta": "/blog/north-america/antigua-and-barbuda/",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 82
-   },
-   {
-    "ruta": "/blog/south-america/paraguay/",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 59
-   },
-   {
-    "ruta": "/blog/south-america/colombia/barranquilla/",
-    "impresiones": 1,
-    "clics": 0,
-    "posicion": 41
-   }
+  "fuentes": [
+    {
+      "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
+      "clave": "direct",
+      "sesiones": 38,
+      "usuarios": 17
+    },
+    {
+      "nombre": "Google (búsqueda orgánica)",
+      "clave": "organic",
+      "sesiones": 2,
+      "usuarios": 1
+    },
+    {
+      "nombre": "YouTube / redes",
+      "clave": "social",
+      "sesiones": 0,
+      "usuarios": 0
+    },
+    {
+      "nombre": "Otros sitios (referidos)",
+      "clave": "referral",
+      "sesiones": 0,
+      "usuarios": 0
+    }
   ],
   "paises": [
-   {
-    "nombre": "Estados Unidos",
-    "impresiones": 6,
-    "clics": 0
-   },
-   {
-    "nombre": "Brasil",
-    "impresiones": 2,
-    "clics": 1
-   },
-   {
-    "nombre": "Australia",
-    "impresiones": 2,
-    "clics": 0
-   },
-   {
-    "nombre": "Canadá",
-    "impresiones": 2,
-    "clics": 0
-   },
-   {
-    "nombre": "Otros (7 países)",
-    "impresiones": 7,
-    "clics": 0
-   }
-  ]
- },
- "estrategias": [
-  {
-   "nombre": "Posts de videos de turismo",
-   "estado": "amarillo",
-   "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
-   "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 8 dic).",
-   "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
+    {
+      "nombre": "Brasil",
+      "usuarios": 10,
+      "sesiones": 23
+    },
+    {
+      "nombre": "Colombia",
+      "usuarios": 3,
+      "sesiones": 7
+    },
+    {
+      "nombre": "Estados Unidos",
+      "usuarios": 3,
+      "sesiones": 7
+    },
+    {
+      "nombre": "España",
+      "usuarios": 2,
+      "sesiones": 2
+    },
+    {
+      "nombre": "Hong Kong",
+      "usuarios": 1,
+      "sesiones": 1
+    }
+  ],
+  "dispositivos": [
+    {
+      "nombre": "Celular",
+      "usuarios": 15,
+      "sesiones": 36
+    },
+    {
+      "nombre": "Computadora",
+      "usuarios": 3,
+      "sesiones": 4
+    }
+  ],
+  "paginas_top": [
+    {
+      "ruta": "/",
+      "nombre": "Inicio",
+      "vistas": 29,
+      "usuarios": 14,
+      "segundos_activos": 419
+    },
+    {
+      "ruta": "/blog/",
+      "nombre": "Blog (portada)",
+      "vistas": 11,
+      "usuarios": 6,
+      "segundos_activos": 38
+    },
+    {
+      "ruta": "/guides/santa-catarina/",
+      "nombre": "Guía de Santa Catarina",
+      "vistas": 5,
+      "usuarios": 3,
+      "segundos_activos": 245
+    },
+    {
+      "ruta": "/no-such-page",
+      "nombre": "Página que no existe (error 404, seguramente una prueba)",
+      "vistas": 2,
+      "usuarios": 1,
+      "segundos_activos": 24
+    },
+    {
+      "ruta": "/blog/africa/",
+      "nombre": "Blog: África",
+      "vistas": 1,
+      "usuarios": 1,
+      "segundos_activos": 20
+    },
+    {
+      "ruta": "/blog/north-america/belize/",
+      "nombre": "Blog: Belice",
+      "vistas": 1,
+      "usuarios": 1,
+      "segundos_activos": 9
+    },
+    {
+      "ruta": "/blog/south-america/",
+      "nombre": "Blog: south-america",
+      "vistas": 1,
+      "usuarios": 1,
+      "segundos_activos": 6
+    },
+    {
+      "ruta": "/blog/south-america/brazil/",
+      "nombre": "Blog: brazil",
+      "vistas": 1,
+      "usuarios": 1,
+      "segundos_activos": 4
+    },
+    {
+      "ruta": "/blog/south-america/brazil/rio-de-janeiro/",
+      "nombre": "Blog: rio-de-janeiro",
+      "vistas": 1,
+      "usuarios": 1,
+      "segundos_activos": 9
+    }
+  ],
+  "clics_salientes": [
+    {
+      "destino": "Canal de YouTube de turismo/Rock Island (videos)",
+      "clics": 5
+    },
+    {
+      "destino": "Instagram",
+      "clics": 2
+    },
+    {
+      "destino": "Spotify",
+      "clics": 1
+    },
+    {
+      "destino": "GetYourGuide (tour)",
+      "clics": 1
+    },
+    {
+      "destino": "ParksNet (afiliado)",
+      "clics": 0
+    }
+  ],
+  "eventos_clave": [
+    {
+      "nombre": "Pidieron la guía de Santa Catarina (formulario enviado)",
+      "cantidad": 2
+    },
+    {
+      "nombre": "Hicieron clic en la guía desde el inicio",
+      "cantidad": 2
+    },
+    {
+      "nombre": "Clic en botón de la guía",
+      "cantidad": 2
+    }
+  ],
+  "busquedas_google": {
+    "por_dia": [
+      {
+        "fecha": "2026-11-23",
+        "clics": 0,
+        "impresiones": 0
+      },
+      {
+        "fecha": "2026-11-24",
+        "clics": 0,
+        "impresiones": 0
+      },
+      {
+        "fecha": "2026-11-25",
+        "clics": 0,
+        "impresiones": 0
+      },
+      {
+        "fecha": "2026-11-26",
+        "clics": 1,
+        "impresiones": 2
+      },
+      {
+        "fecha": "2026-11-27",
+        "clics": 0,
+        "impresiones": 2
+      },
+      {
+        "fecha": "2026-11-28",
+        "clics": 0,
+        "impresiones": 3
+      },
+      {
+        "fecha": "2026-11-29",
+        "clics": 0,
+        "impresiones": 1
+      },
+      {
+        "fecha": "2026-11-30",
+        "clics": 0,
+        "impresiones": 2
+      },
+      {
+        "fecha": "2026-12-01",
+        "clics": 0,
+        "impresiones": 3
+      },
+      {
+        "fecha": "2026-12-02",
+        "clics": 0,
+        "impresiones": 1
+      },
+      {
+        "fecha": "2026-12-03",
+        "clics": 0,
+        "impresiones": 1
+      },
+      {
+        "fecha": "2026-12-04",
+        "clics": 0,
+        "impresiones": 0
+      },
+      {
+        "fecha": "2026-12-05",
+        "clics": 0,
+        "impresiones": 1
+      },
+      {
+        "fecha": "2026-12-06",
+        "clics": 0,
+        "impresiones": 1
+      },
+      {
+        "fecha": "2026-12-07",
+        "clics": 0,
+        "impresiones": 2
+      },
+      {
+        "fecha": "2026-12-08",
+        "clics": 0,
+        "impresiones": 2
+      },
+      {
+        "fecha": "2026-12-09",
+        "clics": 1,
+        "impresiones": 4
+      }
+    ],
+    "consultas": [
+      {
+        "texto": "antigua and barbuda north america",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 82
+      },
+      {
+        "texto": "barranquilla colômbia",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 41
+      },
+      {
+        "texto": "brazil south america",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 58
+      },
+      {
+        "texto": "ecuador",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 12.5
+      },
+      {
+        "texto": "ecuador in south america",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 84.5
+      },
+      {
+        "texto": "guyana south american",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 55.5
+      },
+      {
+        "texto": "pablo and luis",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 82
+      },
+      {
+        "texto": "santa marta colombia",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 32.5
+      },
+      {
+        "texto": "santa marta colombie",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 92
+      },
+      {
+        "texto": "south america suriname",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 52
+      },
+      {
+        "texto": "uruguagio",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 69
+      },
+      {
+        "texto": "uruguay latin america",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 11
+      },
+      {
+        "texto": "villa de leyva",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 11.5
+      },
+      {
+        "texto": "villa de leyva colombia",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 91
+      }
+    ],
+    "paginas": [
+      {
+        "ruta": "/",
+        "impresiones": 3,
+        "clics": 2,
+        "posicion": 28
+      },
+      {
+        "ruta": "/blog/",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 4.5
+      },
+      {
+        "ruta": "/blog/north-america/antigua-and-barbuda/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 82
+      },
+      {
+        "ruta": "/blog/south-america/brazil/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 58
+      },
+      {
+        "ruta": "/blog/south-america/brazil/rio-de-janeiro/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 10
+      },
+      {
+        "ruta": "/blog/south-america/colombia/barranquilla/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 41
+      },
+      {
+        "ruta": "/blog/south-america/colombia/santa-marta/",
+        "impresiones": 3,
+        "clics": 0,
+        "posicion": 52.3
+      },
+      {
+        "ruta": "/blog/south-america/colombia/villa-de-leyva/",
+        "impresiones": 3,
+        "clics": 0,
+        "posicion": 38
+      },
+      {
+        "ruta": "/blog/south-america/ecuador/",
+        "impresiones": 5,
+        "clics": 0,
+        "posicion": 40.4
+      },
+      {
+        "ruta": "/blog/south-america/guyana/",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 55.5
+      },
+      {
+        "ruta": "/blog/south-america/paraguay/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 59
+      },
+      {
+        "ruta": "/blog/south-america/suriname/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 52
+      },
+      {
+        "ruta": "/blog/south-america/uruguay/",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 40
+      }
+    ],
+    "paises": [
+      {
+        "nombre": "Brasil",
+        "impresiones": 2,
+        "clics": 1
+      },
+      {
+        "nombre": "Chile",
+        "impresiones": 1,
+        "clics": 1
+      },
+      {
+        "nombre": "Australia",
+        "impresiones": 2,
+        "clics": 0
+      },
+      {
+        "nombre": "Bangladés",
+        "impresiones": 1,
+        "clics": 0
+      }
+    ]
   },
-  {
-   "nombre": "Links de afiliado ParksNet",
-   "estado": "sin_datos",
-   "que_es": "Links en los posts del Acuario Oceánico, Space Adventure y el tour de Balneario Camboriú.",
-   "dato": "0 clics a ParksNet hasta el 8 dic, porque todavía nadie visitó esos posts.",
-   "lectura": "Ya se puede medir: Google Analytics registra los clics que salen del sitio. Se ve en este tablero."
-  },
-  {
-   "nombre": "SEO de inicio y guías",
-   "estado": "amarillo",
-   "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
-   "dato": "19 apariciones en Google y 1 clic entre el 23 nov y el 7 dic. El inicio aparece en la posición 41,5.",
-   "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos con 4 visitantes (lo mejor del sitio)."
-  },
-  {
-   "nombre": "Mapa del sitio (sitemap)",
-   "estado": "verde",
-   "que_es": "Lista de 81 páginas, reenviada a Google el 8 de diciembre.",
-   "dato": "Google lo leyó por última vez el 8 dic sin errores ni avisos. 0 de 81 páginas figuran indexadas por ahora.",
-   "lectura": "Bien hecho. La indexación de las páginas nuevas puede tardar varios días."
+  "estrategias": [
+    {
+      "nombre": "Posts de videos de turismo",
+      "estado": "amarillo",
+      "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
+      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 8 dic).",
+      "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
+    },
+    {
+      "nombre": "Links de afiliado ParksNet",
+      "estado": "sin_datos",
+      "que_es": "Links en los posts del Acuario Oceánico, Space Adventure y el tour de Balneario Camboriú.",
+      "dato": "0 clics a ParksNet hasta el 8 dic, porque todavía nadie visitó esos posts.",
+      "lectura": "Ya se puede medir: Google Analytics registra los clics que salen del sitio. Se ve en este tablero."
+    },
+    {
+      "nombre": "SEO de inicio y guías",
+      "estado": "amarillo",
+      "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
+      "dato": "19 apariciones en Google y 1 clic entre el 23 nov y el 7 dic. El inicio aparece en la posición 41,5.",
+      "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos con 4 visitantes (lo mejor del sitio)."
+    },
+    {
+      "nombre": "Mapa del sitio (sitemap)",
+      "estado": "verde",
+      "que_es": "Lista de 81 páginas, reenviada a Google el 8 de diciembre.",
+      "dato": "Google lo leyó por última vez el 8 dic sin errores ni avisos. 0 de 81 páginas figuran indexadas por ahora.",
+      "lectura": "Bien hecho. La indexación de las páginas nuevas puede tardar varios días."
+    }
+  ],
+  "recomendaciones": [
+    {
+      "prioridad": 1,
+      "titulo": "Poné el link de cada post en la descripción de su video de YouTube",
+      "por_que": "Hoy 33 de 35 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
+      "impacto": "Alto"
+    },
+    {
+      "prioridad": 2,
+      "titulo": "Pedirle a Google que mire los posts más importantes",
+      "por_que": "Ninguno de los 20 posts nuevos tiene visitas ni aparece en Google. Con la herramienta de inspección de URLs de Search Console se pide revisar los más fuertes (por ejemplo los de Santa Catarina).",
+      "impacto": "Alto"
+    },
+    {
+      "prioridad": 3,
+      "titulo": "Llevar gente a la guía de Santa Catarina desde los posts",
+      "por_que": "2 de 4 visitantes de la guía dejaron sus datos y pasaron en promedio más de 1 minuto. Es lo que mejor convierte. Sumar un aviso a la guía en los posts de Santa Catarina.",
+      "impacto": "Alto"
+    },
+    {
+      "prioridad": 4,
+      "titulo": "Excluir nuestras propias visitas de las estadísticas",
+      "por_que": "Hay visitas a una página que no existe (/no-such-page) que parecen pruebas. Con pocos visitantes, cada prueba ensucia los números.",
+      "impacto": "Medio"
+    },
+    {
+      "prioridad": 5,
+      "titulo": "Reforzar Villa de Leyva y Santa Marta",
+      "por_que": "Ya aparecen en Google (Villa de Leyva en posición 11, casi en la primera página). Más texto y links desde otros posts los pueden subir.",
+      "impacto": "Medio"
+    },
+    {
+      "prioridad": 6,
+      "titulo": "Revisar cómo se ve todo en el celular",
+      "por_que": "Más de 8 de cada 10 visitas son desde celular.",
+      "impacto": "Medio"
+    }
+  ],
+  "cobertura_medicion": {
+    "clics_afiliado": "Medibles ya: Google Analytics registra los clics salientes (evento 'click' con la dirección de destino). Para saber qué post originó cada clic de ParksNet habría que agregar un evento propio con data-affiliate-placement; es un cambio chico al sitio, se hace solo con tu OK."
   }
- ],
- "recomendaciones": [
-  {
-   "prioridad": 1,
-   "titulo": "Poné el link de cada post en la descripción de su video de YouTube",
-   "por_que": "Hoy 33 de 35 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
-   "impacto": "Alto"
-  },
-  {
-   "prioridad": 2,
-   "titulo": "Pedirle a Google que mire los posts más importantes",
-   "por_que": "Ninguno de los 20 posts nuevos tiene visitas ni aparece en Google. Con la herramienta de inspección de URLs de Search Console se pide revisar los más fuertes (por ejemplo los de Santa Catarina).",
-   "impacto": "Alto"
-  },
-  {
-   "prioridad": 3,
-   "titulo": "Llevar gente a la guía de Santa Catarina desde los posts",
-   "por_que": "2 de 4 visitantes de la guía dejaron sus datos y pasaron en promedio más de 1 minuto. Es lo que mejor convierte. Sumar un aviso a la guía en los posts de Santa Catarina.",
-   "impacto": "Alto"
-  },
-  {
-   "prioridad": 4,
-   "titulo": "Excluir nuestras propias visitas de las estadísticas",
-   "por_que": "Hay visitas a una página que no existe (/no-such-page) que parecen pruebas. Con pocos visitantes, cada prueba ensucia los números.",
-   "impacto": "Medio"
-  },
-  {
-   "prioridad": 5,
-   "titulo": "Reforzar Villa de Leyva y Santa Marta",
-   "por_que": "Ya aparecen en Google (Villa de Leyva en posición 11, casi en la primera página). Más texto y links desde otros posts los pueden subir.",
-   "impacto": "Medio"
-  },
-  {
-   "prioridad": 6,
-   "titulo": "Revisar cómo se ve todo en el celular",
-   "por_que": "Más de 8 de cada 10 visitas son desde celular.",
-   "impacto": "Medio"
-  }
- ],
- "cobertura_medicion": {
-  "clics_afiliado": "Medibles ya: Google Analytics registra los clics salientes (evento 'click' con la dirección de destino). Para saber qué post originó cada clic de ParksNet habría que agregar un evento propio con data-affiliate-placement; es un cambio chico al sitio, se hace solo con tu OK."
- }
 }
