@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "sitio": "https://pabloyluisagarcia.com",
-  "actualizado": "2026-12-11T09:15:00-03:00",
-  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 10 de diciembre (último día completo). Los datos de Search Console llegan hasta el 9 de diciembre, porque Google los publica con 2 o 3 días de demora. El estado del mapa del sitio (sitemap) y el texto de las estrategias y recomendaciones son los de la última revisión (9 dic); los números de arriba se actualizaron hoy.",
+  "actualizado": "2026-12-14T09:20:00-03:00",
+  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 13 de diciembre (último día completo). Los datos de Search Console llegan hasta el 12 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números y el estado del mapa del sitio.",
   "periodo": {
     "desde": "2026-11-23",
-    "hasta": "2026-12-10"
+    "hasta": "2026-12-13"
   },
   "resumen": {
     "hoy": {
@@ -15,36 +15,36 @@
     },
     "ayer": {
       "usuarios": 0,
-      "sesiones": 2
+      "sesiones": 0
     },
     "ultimos7": {
-      "usuarios": 5,
-      "sesiones": 15,
-      "paginas_vistas": 20,
-      "nota": "4–10 dic."
+      "usuarios": 4,
+      "sesiones": 8,
+      "paginas_vistas": 11,
+      "nota": "7–13 dic."
     },
     "anteriores7": {
-      "usuarios": 4,
-      "sesiones": 6,
-      "paginas_vistas": 6,
-      "nota": "Compara el 4–10 dic contra el 27 nov–3 dic. Ambas semanas están completas."
+      "usuarios": 7,
+      "sesiones": 13,
+      "paginas_vistas": 15,
+      "nota": "Compara el 7–13 dic contra el 30 nov–6 dic. Ambas semanas están completas."
     },
     "total": {
       "usuarios": 18,
-      "sesiones": 40,
-      "paginas_vistas": 52,
+      "sesiones": 41,
+      "paginas_vistas": 53,
       "usuarios_nuevos": 17,
-      "tasa_interaccion": 0.45,
-      "rebote": 0.55,
-      "duracion_media_seg": 113,
-      "tiempo_activo_seg": 774
+      "tasa_interaccion": 0.46,
+      "rebote": 0.54,
+      "duracion_media_seg": 111,
+      "tiempo_activo_seg": 816
     },
     "google": {
       "clics": 2,
-      "impresiones": 25,
-      "ctr": 0.08,
-      "posicion_media": 42.3,
-      "nota": "Datos de Search Console del 23 nov al 9 dic."
+      "impresiones": 45,
+      "ctr": 0.04,
+      "posicion_media": 35.9,
+      "nota": "Datos de Search Console del 23 nov al 12 dic."
     }
   },
   "visitas_por_dia": [
@@ -173,13 +173,34 @@
       "sesiones": 2,
       "paginas_vistas": 2,
       "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-11",
+      "usuarios": 1,
+      "sesiones": 1,
+      "paginas_vistas": 1,
+      "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-12",
+      "usuarios": 0,
+      "sesiones": 0,
+      "paginas_vistas": 0,
+      "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-13",
+      "usuarios": 0,
+      "sesiones": 0,
+      "paginas_vistas": 0,
+      "usuarios_nuevos": 0
     }
   ],
   "fuentes": [
     {
       "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
       "clave": "direct",
-      "sesiones": 38,
+      "sesiones": 39,
       "usuarios": 17
     },
     {
@@ -205,7 +226,7 @@
     {
       "nombre": "Brasil",
       "usuarios": 10,
-      "sesiones": 23
+      "sesiones": 24
     },
     {
       "nombre": "Colombia",
@@ -232,7 +253,7 @@
     {
       "nombre": "Celular",
       "usuarios": 15,
-      "sesiones": 36
+      "sesiones": 37
     },
     {
       "nombre": "Computadora",
@@ -298,6 +319,13 @@
       "segundos_activos": 4
     },
     {
+      "ruta": "/blog/south-america/brazil/florianopolis/joaquina-beach-florianopolis-guide/",
+      "nombre": "Blog: guía de Joaquina (Florianópolis)",
+      "vistas": 1,
+      "usuarios": 1,
+      "segundos_activos": 42
+    },
+    {
       "ruta": "/blog/south-america/brazil/rio-de-janeiro/",
       "nombre": "Blog: rio-de-janeiro",
       "vistas": 1,
@@ -315,11 +343,11 @@
       "clics": 2
     },
     {
-      "destino": "Spotify",
+      "destino": "GetYourGuide (tour)",
       "clics": 1
     },
     {
-      "destino": "GetYourGuide (tour)",
+      "destino": "Spotify",
       "clics": 1
     },
     {
@@ -427,6 +455,21 @@
         "fecha": "2026-12-09",
         "clics": 1,
         "impresiones": 4
+      },
+      {
+        "fecha": "2026-12-10",
+        "clics": 0,
+        "impresiones": 4
+      },
+      {
+        "fecha": "2026-12-11",
+        "clics": 0,
+        "impresiones": 9
+      },
+      {
+        "fecha": "2026-12-12",
+        "clics": 0,
+        "impresiones": 7
       }
     ],
     "consultas": [
@@ -450,15 +493,21 @@
       },
       {
         "texto": "ecuador",
-        "impresiones": 2,
+        "impresiones": 11,
         "clics": 0,
-        "posicion": 12.5
+        "posicion": 14.5
+      },
+      {
+        "texto": "ecuador ecuador ecuador",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 7
       },
       {
         "texto": "ecuador in south america",
-        "impresiones": 2,
+        "impresiones": 6,
         "clics": 0,
-        "posicion": 84.5
+        "posicion": 83.3
       },
       {
         "texto": "guyana south american",
@@ -513,6 +562,12 @@
         "impresiones": 1,
         "clics": 0,
         "posicion": 91
+      },
+      {
+        "texto": "wquador",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 50
       }
     ],
     "paginas": [
@@ -541,6 +596,12 @@
         "posicion": 58
       },
       {
+        "ruta": "/blog/south-america/brazil/florianopolis/joaquina-beach-florianopolis-guide/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 7
+      },
+      {
         "ruta": "/blog/south-america/brazil/rio-de-janeiro/",
         "impresiones": 1,
         "clics": 0,
@@ -566,9 +627,9 @@
       },
       {
         "ruta": "/blog/south-america/ecuador/",
-        "impresiones": 5,
+        "impresiones": 24,
         "clics": 0,
-        "posicion": 40.4
+        "posicion": 31.3
       },
       {
         "ruta": "/blog/south-america/guyana/",
@@ -613,6 +674,16 @@
       },
       {
         "nombre": "Bangladés",
+        "impresiones": 2,
+        "clics": 0
+      },
+      {
+        "nombre": "Canadá",
+        "impresiones": 3,
+        "clics": 0
+      },
+      {
+        "nombre": "Alemania",
         "impresiones": 1,
         "clics": 0
       }
@@ -644,7 +715,7 @@
       "nombre": "Mapa del sitio (sitemap)",
       "estado": "verde",
       "que_es": "Lista de 81 páginas, reenviada a Google el 8 de diciembre.",
-      "dato": "Google lo leyó por última vez el 8 dic sin errores ni avisos. 0 de 81 páginas figuran indexadas por ahora.",
+      "dato": "Google lo leyó por última vez el 12 dic sin errores ni avisos. 0 de 81 páginas figuran indexadas por ahora.",
       "lectura": "Bien hecho. La indexación de las páginas nuevas puede tardar varios días."
     }
   ],
