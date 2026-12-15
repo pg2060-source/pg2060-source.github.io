@@ -23,6 +23,43 @@ Licenses below allow commercial use. CC BY and CC BY-SA require attribution, a l
 - License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - Local files: `images/villa-de-leyva-640.webp`, `images/villa-de-leyva-1200.webp`, `images/villa-de-leyva-1600.webp`
 
+### Villa de Leyva guide
+
+- What it shows: Plaza Mayor of Villa de Leyva, with the stone square, the central fountain and the white colonial houses. Hero of the Villa de Leyva guide. This is a different frame from the city-page photo.
+- File on Wikimedia Commons: [Plaza Mayor, Villa de Leyva 01.jpg](https://commons.wikimedia.org/wiki/File:Plaza_Mayor,_Villa_de_Leyva_01.jpg)
+- Author: Bernard Gagnon
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The file page dual-licenses the photo with `{{self|GFDL|cc-by-sa-4.0,3.0,2.5,2.0,1.0}}`. This site uses CC BY-SA 4.0.
+- Local files: `images/villa-de-leyva-guide-plaza-640.webp`, `images/villa-de-leyva-guide-plaza-1200.webp`, `images/villa-de-leyva-guide-plaza-1600.webp`
+- Used as the hero of the Villa de Leyva guide.
+
+- What it shows: Calle La Galleta, a cobblestone street of whitewashed houses in Villa de Leyva.
+- File on Wikimedia Commons: [Calle La Galleta Villa de Leyva.JPG](https://commons.wikimedia.org/wiki/File:Calle_La_Galleta_Villa_de_Leyva.JPG)
+- Author: Crys 08
+- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The file page uses the CC BY-SA 3.0 license and was uploaded for Wiki Loves Monuments 2012.
+- Local files: `images/villa-de-leyva-guide-street-640.webp`, `images/villa-de-leyva-guide-street-1200.webp`, `images/villa-de-leyva-guide-street-1600.webp`
+- Used in the Villa de Leyva guide, in the Plaza Mayor section.
+
+- What it shows: the fossil of the marine reptile found at Villa de Leyva in 1977, on display in place at Museo El Fósil. The file description names it Kronosaurus boyacensis; the specimen was later reassigned to Monquirasaurus boyacensis.
+- File on Wikimedia Commons: [Cronosaurio1.JPG](https://commons.wikimedia.org/wiki/File:Cronosaurio1.JPG)
+- Author: Alerios
+- License: [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). The file page uses the CC BY-SA 2.5 license. The author is credited as Alerios.
+- Local files: `images/villa-de-leyva-guide-fossil-640.webp`, `images/villa-de-leyva-guide-fossil-1200.webp`, `images/villa-de-leyva-guide-fossil-1600.webp`
+- Used in the Villa de Leyva guide, in the El Fósil section.
+
+- What it shows: Casa Terracota, the fired-clay house near Villa de Leyva.
+- File on Wikimedia Commons: [Casa de Terracota.jpg](https://commons.wikimedia.org/wiki/File:Casa_de_Terracota.jpg)
+- Author: amontero89
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The file page uses `{{self|cc-by-sa-4.0}}`.
+- Local files: `images/villa-de-leyva-guide-terracota-640.webp`, `images/villa-de-leyva-guide-terracota-1200.webp`, `images/villa-de-leyva-guide-terracota-1600.webp`
+- Used in the Villa de Leyva guide, in the nearby-sights section.
+
+- What it shows: a panoramic view of the turquoise pools at Pozos Azules, Villa de Leyva.
+- File on Wikimedia Commons: [Pozos Azules en Villa de Leyva.jpg](https://commons.wikimedia.org/wiki/File:Pozos_Azules_en_Villa_de_Leyva.jpg)
+- Author: Astromario
+- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The file page uses the CC BY-SA 3.0 license.
+- Local files: `images/villa-de-leyva-guide-pozos-640.webp`, `images/villa-de-leyva-guide-pozos-1200.webp`, `images/villa-de-leyva-guide-pozos-1600.webp`
+- Used in the Villa de Leyva guide, in the nearby-sights section.
+
 ### Santa Marta
 
 - What it shows: El Rodadero beach, Santa Marta.
