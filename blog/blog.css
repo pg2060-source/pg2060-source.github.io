@@ -904,6 +904,27 @@ footer {
   color: var(--apple-blue-hover);
 }
 
+/* Section headings inside a long guide. Scoped so city pages without them stay the same. */
+.city-copy h2 {
+  font-size: clamp(1.35rem, 2.2vw, 1.65rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--apple-dark);
+  margin: 36px 0 12px;
+  text-align: left;
+}
+
+.city-copy h3 {
+  font-size: 1.08rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  color: var(--apple-dark);
+  margin: 22px 0 8px;
+  text-align: left;
+}
+
 .photo-credit {
   max-width: 680px;
   margin: 0 auto 20px;

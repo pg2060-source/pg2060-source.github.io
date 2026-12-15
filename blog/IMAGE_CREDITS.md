@@ -68,6 +68,40 @@ Licenses below allow commercial use. CC BY and CC BY-SA require attribution, a l
 - License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
 - Local files: `images/santa-marta-640.webp`, `images/santa-marta-1200.webp`, `images/santa-marta-1600.webp`
 
+### Santa Marta guide
+
+The guide post is not linked from the Santa Marta city page. These five files are used only on that post. Each license was read from the Wikimedia Commons file page. The WebP files are resized copies.
+
+- What it shows: the bay of Santa Marta from the north end of the Camellón Rodrigo de Bastidas, used as the guide hero.
+- File on Wikimedia Commons: [2018 Santa Marta (Colombia) - Bahía de Santa Marta desde el extremo norte del Camellón Rodrigo de Bastidas.jpg](https://commons.wikimedia.org/wiki/File:2018_Santa_Marta_(Colombia)_-_Bah%C3%ADa_de_Santa_Marta_desde_el_extremo_norte_del_Camell%C3%B3n_Rodrigo_de_Bastidas.jpg)
+- Author: Felipe Restrepo Acosta
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The file page uses the Creative Commons Attribution-Share Alike 4.0 International license, stated by the author.
+- Local files: `images/santa-marta-bay-640.webp`, `images/santa-marta-bay-1200.webp`, `images/santa-marta-bay-1600.webp`
+
+- What it shows: fishing boats in the bay at Taganga, with the village on the hill behind. Commons coordinates 11.267338, -74.191448, in the Taganga category.
+- File on Wikimedia Commons: [Taganga bay (4626718160).jpg](https://commons.wikimedia.org/wiki/File:Taganga_bay_(4626718160).jpg)
+- Author: Jorge Láscar
+- License: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). FlickreviewR reviewed the Flickr upload.
+- Local files: `images/taganga-bay-640.webp`, `images/taganga-bay-1200.webp`, `images/taganga-bay-1600.webp`
+
+- What it shows: the cove at Playa Grande, the beach just past Taganga with no road access. Commons coordinates 11.271351, -74.196929, filed under Taganga, and reviewed by trusted Panoramio users.
+- File on Wikimedia Commons: [Playa Grande 2 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Playa_Grande_2_-_panoramio.jpg)
+- Author: Tamyx
+- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Local files: `images/playa-grande-taganga-640.webp`, `images/playa-grande-taganga-1200.webp`, `images/playa-grande-taganga-1600.webp`
+
+- What it shows: the beach at Bahía Concha, inside Tayrona National Park. Commons coordinates 11.300908, -74.1494086, in the category Beaches of Parque Nacional Natural Tayrona.
+- File on Wikimedia Commons: [Playa Bahía Concha.jpg](https://commons.wikimedia.org/wiki/File:Playa_Bah%C3%ADa_Concha.jpg)
+- Author: Xemenendura
+- License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Local files: `images/bahia-concha-640.webp`, `images/bahia-concha-1200.webp`, `images/bahia-concha-1600.webp`
+
+- What it shows: Cabo San Juan del Guía in Tayrona National Park, with palms, boulders, and a boat on the sand. Commons coordinates 11.32976111, -73.96543333, in the category Beaches of Parque Nacional Natural Tayrona. The file description names Cabo San Juan.
+- File on Wikimedia Commons: [119 Tayrona Colombia Cabo San Juan Beach.JPG](https://commons.wikimedia.org/wiki/File:119_Tayrona_Colombia_Cabo_San_Juan_Beach.JPG)
+- Author: David Shankbone
+- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Local files: `images/cabo-san-juan-tayrona-640.webp`, `images/cabo-san-juan-tayrona-1200.webp`, `images/cabo-san-juan-tayrona-1600.webp`
+
 ### Cartagena
 
 - What it shows: colonial balconies and bougainvillea in Cartagena.
