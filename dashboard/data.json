@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "sitio": "https://pabloyluisagarcia.com",
-  "actualizado": "2026-12-15T09:17:59-03:00",
-  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 14 de diciembre (último día completo). Los datos de Search Console llegan hasta el 13 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números y el estado del mapa del sitio.",
+  "actualizado": "2026-12-16T09:13:00-03:00",
+  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 15 de diciembre (último día completo). Los datos de Search Console llegan hasta el 14 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números y el estado del mapa del sitio.",
   "periodo": {
     "desde": "2026-11-23",
-    "hasta": "2026-12-14"
+    "hasta": "2026-12-15"
   },
   "resumen": {
     "hoy": {
@@ -14,37 +14,37 @@
       "nota": "Hoy todavía no hay datos: Google Analytics tarda unas horas en mostrarlos."
     },
     "ayer": {
-      "usuarios": 0,
-      "sesiones": 1
+      "usuarios": 1,
+      "sesiones": 2
     },
     "ultimos7": {
-      "usuarios": 6,
-      "sesiones": 12,
-      "paginas_vistas": 14,
-      "nota": "8–14 dic."
-    },
-    "anteriores7": {
       "usuarios": 4,
       "sesiones": 9,
-      "paginas_vistas": 12,
-      "nota": "Compara el 8–14 dic contra el 1–7 dic. Ambas semanas están completas."
+      "paginas_vistas": 13,
+      "nota": "9–15 dic."
+    },
+    "anteriores7": {
+      "usuarios": 5,
+      "sesiones": 12,
+      "paginas_vistas": 14,
+      "nota": "Compara el 9–15 dic contra el 2–8 dic. Ambas semanas están completas."
     },
     "total": {
       "usuarios": 18,
-      "sesiones": 42,
-      "paginas_vistas": 54,
+      "sesiones": 44,
+      "paginas_vistas": 57,
       "usuarios_nuevos": 17,
       "tasa_interaccion": 0.45,
       "rebote": 0.55,
-      "duracion_media_seg": 109,
+      "duracion_media_seg": 110,
       "tiempo_activo_seg": 816
     },
     "google": {
       "clics": 2,
-      "impresiones": 49,
+      "impresiones": 52,
       "ctr": 0.04,
-      "posicion_media": 33.7,
-      "nota": "Datos de Search Console del 23 nov al 13 dic."
+      "posicion_media": 32.3,
+      "nota": "Datos de Search Console del 23 nov al 14 dic."
     }
   },
   "visitas_por_dia": [
@@ -201,13 +201,20 @@
       "sesiones": 1,
       "paginas_vistas": 1,
       "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-15",
+      "usuarios": 1,
+      "sesiones": 2,
+      "paginas_vistas": 3,
+      "usuarios_nuevos": 0
     }
   ],
   "fuentes": [
     {
       "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
       "clave": "direct",
-      "sesiones": 40,
+      "sesiones": 42,
       "usuarios": 17
     },
     {
@@ -238,7 +245,7 @@
     {
       "nombre": "Estados Unidos",
       "usuarios": 3,
-      "sesiones": 8
+      "sesiones": 10
     },
     {
       "nombre": "Colombia",
@@ -260,7 +267,7 @@
     {
       "nombre": "Celular",
       "usuarios": 15,
-      "sesiones": 38
+      "sesiones": 40
     },
     {
       "nombre": "Computadora",
@@ -279,7 +286,7 @@
     {
       "ruta": "/blog/",
       "nombre": "Blog (portada)",
-      "vistas": 12,
+      "vistas": 15,
       "usuarios": 6,
       "segundos_activos": 38
     },
@@ -482,6 +489,11 @@
         "fecha": "2026-12-13",
         "clics": 0,
         "impresiones": 4
+      },
+      {
+        "fecha": "2026-12-14",
+        "clics": 0,
+        "impresiones": 3
       }
     ],
     "consultas": [
@@ -519,7 +531,7 @@
         "texto": "ecuador in south america",
         "impresiones": 6,
         "clics": 0,
-        "posicion": 83.3
+        "posicion": 83.33
       },
       {
         "texto": "guyana south american",
@@ -528,10 +540,22 @@
         "posicion": 55.5
       },
       {
+        "texto": "joaquina praia",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 7
+      },
+      {
         "texto": "pablo and luis",
         "impresiones": 1,
         "clics": 0,
         "posicion": 82
+      },
+      {
+        "texto": "praia joaquina",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 11
       },
       {
         "texto": "santa marta colombia",
@@ -609,9 +633,9 @@
       },
       {
         "ruta": "/blog/south-america/brazil/florianopolis/joaquina-beach-florianopolis-guide/",
-        "impresiones": 1,
+        "impresiones": 3,
         "clics": 0,
-        "posicion": 7
+        "posicion": 8.33
       },
       {
         "ruta": "/blog/south-america/brazil/rio-de-janeiro/",
@@ -629,7 +653,7 @@
         "ruta": "/blog/south-america/colombia/santa-marta/",
         "impresiones": 3,
         "clics": 0,
-        "posicion": 52.3
+        "posicion": 52.33
       },
       {
         "ruta": "/blog/south-america/colombia/villa-de-leyva/",
@@ -639,9 +663,9 @@
       },
       {
         "ruta": "/blog/south-america/ecuador/",
-        "impresiones": 28,
+        "impresiones": 29,
         "clics": 0,
-        "posicion": 28.2
+        "posicion": 27.55
       },
       {
         "ruta": "/blog/south-america/guyana/",
@@ -681,7 +705,7 @@
       },
       {
         "nombre": "Estados Unidos",
-        "impresiones": 26,
+        "impresiones": 28,
         "clics": 0
       },
       {
@@ -706,21 +730,21 @@
       "nombre": "Posts de videos de turismo",
       "estado": "amarillo",
       "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
-      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 14 dic).",
+      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 15 dic).",
       "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
     },
     {
       "nombre": "Links de afiliado ParksNet",
       "estado": "sin_datos",
       "que_es": "Links en los posts del Acuario Oceánico, Space Adventure y el tour de Balneario Camboriú.",
-      "dato": "0 clics a ParksNet hasta el 14 dic, porque todavía nadie visitó esos posts.",
+      "dato": "0 clics a ParksNet hasta el 15 dic, porque todavía nadie visitó esos posts.",
       "lectura": "Ya se puede medir: Google Analytics registra los clics que salen del sitio. Se ve en este tablero."
     },
     {
       "nombre": "SEO de inicio y guías",
       "estado": "amarillo",
       "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
-      "dato": "49 apariciones en Google y 2 clics entre el 23 nov y el 13 dic. El inicio aparece en la posición 28.",
+      "dato": "52 apariciones en Google y 2 clics entre el 23 nov y el 14 dic. El inicio aparece en la posición 28.",
       "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos con 4 visitantes (lo mejor del sitio)."
     },
     {
@@ -735,7 +759,7 @@
     {
       "prioridad": 1,
       "titulo": "Poné el link de cada post en la descripción de su video de YouTube",
-      "por_que": "Hoy 40 de 42 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
+      "por_que": "Hoy 42 de 44 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
       "impacto": "Alto"
     },
     {
