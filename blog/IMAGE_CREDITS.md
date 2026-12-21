@@ -32,12 +32,25 @@ Licenses below allow commercial use. CC BY and CC BY-SA require attribution, a l
 - Local files: `images/villa-de-leyva-guide-plaza-640.webp`, `images/villa-de-leyva-guide-plaza-1200.webp`, `images/villa-de-leyva-guide-plaza-1600.webp`
 - Used as the hero of the Villa de Leyva guide.
 
-- What it shows: Calle La Galleta, a cobblestone street of whitewashed houses in Villa de Leyva.
-- File on Wikimedia Commons: [Calle La Galleta Villa de Leyva.JPG](https://commons.wikimedia.org/wiki/File:Calle_La_Galleta_Villa_de_Leyva.JPG)
-- Author: Crys 08
-- License: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The file page uses the CC BY-SA 3.0 license and was uploaded for Wiki Loves Monuments 2012.
-- Local files: `images/villa-de-leyva-guide-street-640.webp`, `images/villa-de-leyva-guide-street-1200.webp`, `images/villa-de-leyva-guide-street-1600.webp`
+- What it shows: Pablo and Luisa Garcia in the green countryside around Villa de Leyva, with the mountains of the valley behind them.
+- Author: Pablo & Luisa Garcia
+- Local files: `images/villa-de-leyva-valley-pablo-luisa.jpg`, `images/villa-de-leyva-valley-pablo-luisa-640.jpg`, `images/villa-de-leyva-valley-pablo-luisa-1200.jpg`
+- Used in the Villa de Leyva guide, after the introduction.
+
+- What it shows: Plaza Mayor in Villa de Leyva on a sunny day, with cobblestones, a white colonial walkway and balconies, and mountains behind the square.
+- Author: Pablo & Luisa Garcia
+- Local files: `images/villa-de-leyva-plaza-mayor-day.jpg`, `images/villa-de-leyva-plaza-mayor-day-640.jpg`, `images/villa-de-leyva-plaza-mayor-day-1200.jpg`
 - Used in the Villa de Leyva guide, in the Plaza Mayor section.
+
+- What it shows: a milhoja pastry topped with arequipe on a white plate, from La Milhoja in Villa de Leyva.
+- Author: Pablo & Luisa Garcia
+- Local files: `images/villa-de-leyva-la-milhoja.jpg`, `images/villa-de-leyva-la-milhoja-640.jpg`, `images/villa-de-leyva-la-milhoja-1200.jpg`
+- Used in the Villa de Leyva guide, in the La Milhoja section.
+
+- What it shows: Pablo and Luisa Garcia at night in Plaza Mayor, Villa de Leyva, in jackets and a beanie, with the lit colonial buildings and cobblestones behind them.
+- Author: Pablo & Luisa Garcia
+- Local files: `images/villa-de-leyva-plaza-mayor-night.jpg`, `images/villa-de-leyva-plaza-mayor-night-640.jpg`, `images/villa-de-leyva-plaza-mayor-night-1200.jpg`
+- Used in the Villa de Leyva guide, in the Climate and what to wear section.
 
 - What it shows: the fossil of the marine reptile found at Villa de Leyva in 1977, on display in place at Museo El Fósil. The file description names it Kronosaurus boyacensis; the specimen was later reassigned to Monquirasaurus boyacensis.
 - File on Wikimedia Commons: [Cronosaurio1.JPG](https://commons.wikimedia.org/wiki/File:Cronosaurio1.JPG)

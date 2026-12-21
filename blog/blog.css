@@ -975,6 +975,22 @@ footer {
   color: var(--apple-dark);
 }
 
+/* Portrait photos: keep the full frame, cap height, and avoid a stretched full-width column. */
+.city-copy .post-figure.is-portrait img {
+  width: auto;
+  max-width: min(100%, 420px);
+  max-height: 640px;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .city-copy .post-figure.is-portrait img {
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+  }
+}
+
 .destination-card-overlay .card-credit {
   display: block;
   margin-top: 8px;
