@@ -601,52 +601,78 @@
 
     /* ── STORE ── */
     .store-section {
+      background: var(--apple-white);
+      padding: 118px 24px 64px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .store-card {
       position: relative;
+      width: 100%;
+      max-width: 1120px;
+      aspect-ratio: 2 / 1;
+      border-radius: 28px;
       overflow: hidden;
-      background: var(--apple-dark);
+      background: #fbf6ef;
+      box-shadow: 0 18px 50px rgba(0,0,0,0.08);
+    }
+
+    .store-card picture {
+      display: block;
+      width: 100%;
+      height: 100%;
     }
 
     .store-img {
       width: 100%;
+      height: 100%;
       display: block;
-      max-height: 640px;
       object-fit: cover;
-      opacity: 0.92;
+      object-position: right center;
     }
 
     .store-overlay {
       position: absolute;
       top: 0;
-      right: 0;
-      width: 320px;
+      bottom: 0;
+      left: 0;
+      width: 50%;
       display: flex;
       flex-direction: column;
-      align-items: flex-end;
-      justify-content: flex-start;
-      padding: 36px 36px;
-      background: linear-gradient(
-        to right,
-        rgba(0,0,0,0.0) 0%,
-        rgba(0,0,0,0.72) 100%
-      );
-      text-align: right;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 0 0 0 7.8%;
+      text-align: left;
+      background: none;
     }
 
     .store-overlay .section-label {
-      color: rgba(255,255,255,0.6);
+      color: var(--apple-blue);
+      margin-bottom: 14px;
     }
 
     .store-overlay h2 {
-      color: #f5f5f7;
-      margin-bottom: 10px;
+      font-size: clamp(2.4rem, 4.6vw, 3.6rem);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: var(--apple-dark);
+      margin-bottom: 16px;
+      text-shadow: none;
     }
 
     .store-overlay p {
-      font-size: 17px;
-      color: rgba(245,245,247,0.72);
-      margin-bottom: 28px;
+      font-size: clamp(17px, 1.7vw, 21px);
+      color: var(--apple-mid);
+      margin-bottom: 32px;
       text-shadow: none;
       line-height: 1.5;
+      letter-spacing: -0.01em;
+    }
+
+    .store-overlay .btn {
+      padding: 13px 30px;
+      font-size: 16px;
     }
 
     /* ── SOCIAL ── */
@@ -714,18 +740,48 @@
         height: 200px;
       }
 
-      .store-img {
-        min-height: 480px;
+      .store-section {
+        padding: 100px 16px 40px;
+      }
+
+      .store-card {
+        aspect-ratio: auto;
+        display: flex;
+        flex-direction: column;
+        border-radius: 22px;
       }
 
       .store-overlay {
+        position: relative;
+        order: 1;
         width: 100%;
-        background: linear-gradient(
-          to bottom,
-          rgba(0,0,0,0.65) 0%,
-          rgba(0,0,0,0.0) 100%
-        );
-        padding: 28px 24px;
+        padding: 40px 24px 12px;
+        align-items: center;
+        text-align: center;
+        background: none;
+      }
+
+      .store-overlay h2 {
+        font-size: clamp(2.1rem, 9vw, 2.8rem);
+        margin-bottom: 12px;
+      }
+
+      .store-overlay p {
+        font-size: 17px;
+        margin-bottom: 24px;
+      }
+
+      .store-card picture {
+        order: 2;
+        height: auto;
+      }
+
+      .store-img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 800 / 734;
+        object-fit: cover;
+        object-position: center bottom;
       }
 
       .section {
@@ -1375,12 +1431,17 @@
 
 <!-- STORE -->
 <div class="store-section" id="store">
-  <img class="store-img" src="images/identity-2560.webp" srcset="images/identity-960.webp 960w, images/identity-1600.webp 1600w, images/identity-2560.webp 2560w" sizes="100vw" alt="Rock Island Apparel" width="2560" height="1440" loading="lazy" decoding="async">
-  <div class="store-overlay">
-    <p class="section-label">Shop</p>
-    <h2>Rock Island Apparel</h2>
-    <p>Wear the attitude. Live the rock.</p>
-    <a href="https://rockisland.pabloyluisagarcia.com/" target="_blank" class="btn">Shop Now</a>
+  <div class="store-card">
+    <picture>
+      <source media="(max-width: 768px)" srcset="images/store-hero-mobile-800.webp 800w, images/store-hero-mobile-1200.webp 1200w" sizes="calc(100vw - 32px)" width="800" height="734">
+      <img class="store-img" src="images/store-hero-1600.webp" srcset="images/store-hero-960.webp 960w, images/store-hero-1600.webp 1600w, images/store-hero-2560.webp 2560w" sizes="(max-width: 1168px) calc(100vw - 48px), 1120px" alt="Model wearing the Rock Island Born to Play Bass Creme t-shirt" width="2560" height="1280" loading="lazy" decoding="async">
+    </picture>
+    <div class="store-overlay">
+      <p class="section-label">Shop</p>
+      <h2>Rock Island<br>Apparel</h2>
+      <p>Wear the attitude. Live the rock.</p>
+      <a href="https://rockisland.pabloyluisagarcia.com/" target="_blank" rel="noopener" class="btn">Shop Now</a>
+    </div>
   </div>
 </div>
 
