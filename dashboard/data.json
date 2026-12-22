@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "sitio": "https://pabloyluisagarcia.com",
-  "actualizado": "2026-12-21T09:12:00-03:00",
-  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 20 de diciembre (último día completo). Los datos de Search Console llegan hasta el 19 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números y el estado del mapa del sitio.",
+  "actualizado": "2026-12-22T09:15:00-03:00",
+  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 21 de diciembre (último día completo). Los datos de Search Console llegan hasta el 20 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números.",
   "periodo": {
     "desde": "2026-11-23",
-    "hasta": "2026-12-20"
+    "hasta": "2026-12-21"
   },
   "resumen": {
     "hoy": {
@@ -14,37 +14,37 @@
       "nota": "Hoy todavía no hay datos: Google Analytics tarda unas horas en mostrarlos."
     },
     "ayer": {
-      "usuarios": 0,
+      "usuarios": 1,
       "sesiones": 1
     },
     "ultimos7": {
-      "usuarios": 2,
+      "usuarios": 3,
       "sesiones": 8,
       "paginas_vistas": 9,
-      "nota": "14–20 dic."
+      "nota": "15–21 dic."
     },
     "anteriores7": {
       "usuarios": 4,
-      "sesiones": 8,
-      "paginas_vistas": 11,
-      "nota": "Compara el 14–20 dic contra el 7–13 dic. Ambas semanas están completas."
+      "sesiones": 9,
+      "paginas_vistas": 12,
+      "nota": "Compara el 15–21 dic contra el 8–14 dic. Ambas semanas están completas."
     },
     "total": {
-      "usuarios": 19,
-      "sesiones": 49,
-      "paginas_vistas": 62,
-      "usuarios_nuevos": 18,
-      "tasa_interaccion": 0.43,
-      "rebote": 0.57,
+      "usuarios": 20,
+      "sesiones": 50,
+      "paginas_vistas": 63,
+      "usuarios_nuevos": 19,
+      "tasa_interaccion": 0.44,
+      "rebote": 0.56,
       "duracion_media_seg": 100,
-      "tiempo_activo_seg": 828
+      "tiempo_activo_seg": 893
     },
     "google": {
       "clics": 2,
-      "impresiones": 69,
+      "impresiones": 75,
       "ctr": 0.03,
-      "posicion_media": 37.5,
-      "nota": "Datos de Search Console del 23 nov al 19 dic."
+      "posicion_media": 39,
+      "nota": "Datos de Search Console del 23 nov al 20 dic."
     }
   },
   "visitas_por_dia": [
@@ -243,14 +243,21 @@
       "sesiones": 1,
       "paginas_vistas": 1,
       "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-21",
+      "usuarios": 1,
+      "sesiones": 1,
+      "paginas_vistas": 1,
+      "usuarios_nuevos": 1
     }
   ],
   "fuentes": [
     {
       "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
       "clave": "direct",
-      "sesiones": 47,
-      "usuarios": 18
+      "sesiones": 48,
+      "usuarios": 19
     },
     {
       "nombre": "Google (búsqueda orgánica)",
@@ -274,18 +281,18 @@
   "paises": [
     {
       "nombre": "Brasil",
-      "usuarios": 11,
-      "sesiones": 27
-    },
-    {
-      "nombre": "Estados Unidos",
-      "usuarios": 3,
-      "sesiones": 12
+      "usuarios": 12,
+      "sesiones": 28
     },
     {
       "nombre": "Colombia",
       "usuarios": 3,
       "sesiones": 7
+    },
+    {
+      "nombre": "Estados Unidos",
+      "usuarios": 3,
+      "sesiones": 12
     },
     {
       "nombre": "España",
@@ -306,8 +313,8 @@
     },
     {
       "nombre": "Computadora",
-      "usuarios": 3,
-      "sesiones": 4
+      "usuarios": 4,
+      "sesiones": 5
     }
   ],
   "paginas_top": [
@@ -380,6 +387,13 @@
       "vistas": 1,
       "usuarios": 1,
       "segundos_activos": 9
+    },
+    {
+      "ruta": "/blog/south-america/colombia/villa-de-leyva/villa-de-leyva-guide/",
+      "nombre": "Blog: villa-de-leyva-guide",
+      "vistas": 1,
+      "usuarios": 1,
+      "segundos_activos": 65
     }
   ],
   "clics_salientes": [
@@ -554,6 +568,11 @@
         "fecha": "2026-12-19",
         "clics": 0,
         "impresiones": 4
+      },
+      {
+        "fecha": "2026-12-20",
+        "clics": 0,
+        "impresiones": 6
       }
     ],
     "consultas": [
@@ -571,9 +590,9 @@
       },
       {
         "texto": "baru island cartagena",
-        "impresiones": 1,
+        "impresiones": 2,
         "clics": 0,
-        "posicion": 76
+        "posicion": 81.5
       },
       {
         "texto": "brazil south america",
@@ -591,7 +610,7 @@
         "texto": "ecuador",
         "impresiones": 12,
         "clics": 0,
-        "posicion": 14.25
+        "posicion": 14.3
       },
       {
         "texto": "ecuador ecuador ecuador",
@@ -603,7 +622,7 @@
         "texto": "ecuador in south america",
         "impresiones": 6,
         "clics": 0,
-        "posicion": 83.33
+        "posicion": 83.3
       },
       {
         "texto": "florianopolis joaquina",
@@ -642,10 +661,22 @@
         "posicion": 98
       },
       {
+        "texto": "la paz maxico",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 63
+      },
+      {
         "texto": "la paz mexico",
         "impresiones": 2,
         "clics": 0,
         "posicion": 61
+      },
+      {
+        "texto": "la paz mezico",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 70
       },
       {
         "texto": "la paz. mexico",
@@ -709,7 +740,7 @@
       },
       {
         "texto": "tijuana border",
-        "impresiones": 1,
+        "impresiones": 2,
         "clics": 0,
         "posicion": 81
       },
@@ -777,15 +808,15 @@
       },
       {
         "ruta": "/blog/north-america/mexico/la-paz/",
-        "impresiones": 5,
+        "impresiones": 7,
         "clics": 0,
-        "posicion": 78
+        "posicion": 74.7
       },
       {
         "ruta": "/blog/north-america/mexico/tijuana/",
-        "impresiones": 2,
+        "impresiones": 3,
         "clics": 0,
-        "posicion": 75
+        "posicion": 77
       },
       {
         "ruta": "/blog/north-america/nicaragua/",
@@ -800,10 +831,16 @@
         "posicion": 58
       },
       {
+        "ruta": "/blog/south-america/brazil/florianopolis/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 11
+      },
+      {
         "ruta": "/blog/south-america/brazil/florianopolis/joaquina-beach-florianopolis-guide/",
         "impresiones": 7,
         "clics": 0,
-        "posicion": 12.71
+        "posicion": 12.7
       },
       {
         "ruta": "/blog/south-america/brazil/rio-de-janeiro/",
@@ -819,15 +856,15 @@
       },
       {
         "ruta": "/blog/south-america/colombia/cartagena/baru-peninsula-near-cartagena/",
-        "impresiones": 1,
+        "impresiones": 2,
         "clics": 0,
-        "posicion": 76
+        "posicion": 81.5
       },
       {
         "ruta": "/blog/south-america/colombia/santa-marta/",
         "impresiones": 3,
         "clics": 0,
-        "posicion": 52.33
+        "posicion": 52.3
       },
       {
         "ruta": "/blog/south-america/colombia/villa-de-leyva/",
@@ -839,13 +876,13 @@
         "ruta": "/blog/south-america/ecuador/",
         "impresiones": 29,
         "clics": 0,
-        "posicion": 27.55
+        "posicion": 27.6
       },
       {
         "ruta": "/blog/south-america/guyana/",
         "impresiones": 4,
         "clics": 0,
-        "posicion": 61.75
+        "posicion": 61.8
       },
       {
         "ruta": "/blog/south-america/paraguay/",
@@ -870,22 +907,18 @@
         "impresiones": 2,
         "clics": 0,
         "posicion": 40
+      },
+      {
+        "ruta": "/guides/santa-catarina/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 30
       }
     ],
     "paises": [
       {
-        "nombre": "Brasil",
-        "impresiones": 2,
-        "clics": 1
-      },
-      {
-        "nombre": "Chile",
-        "impresiones": 1,
-        "clics": 1
-      },
-      {
         "nombre": "Estados Unidos",
-        "impresiones": 38,
+        "impresiones": 43,
         "clics": 0
       },
       {
@@ -899,27 +932,32 @@
         "clics": 0
       },
       {
+        "nombre": "Reino Unido",
+        "impresiones": 3,
+        "clics": 0
+      },
+      {
+        "nombre": "Brasil",
+        "impresiones": 2,
+        "clics": 1
+      },
+      {
         "nombre": "Australia",
         "impresiones": 2,
         "clics": 0
       },
       {
-        "nombre": "Reino Unido",
-        "impresiones": 2,
+        "nombre": "Chile",
+        "impresiones": 1,
+        "clics": 1
+      },
+      {
+        "nombre": "Azerbaiyán",
+        "impresiones": 1,
         "clics": 0
       },
       {
         "nombre": "Alemania",
-        "impresiones": 1,
-        "clics": 0
-      },
-      {
-        "nombre": "Arabia Saudita",
-        "impresiones": 1,
-        "clics": 0
-      },
-      {
-        "nombre": "Azerbaiyán",
         "impresiones": 1,
         "clics": 0
       },
@@ -939,12 +977,12 @@
         "clics": 0
       },
       {
-        "nombre": "India",
+        "nombre": "Indonesia",
         "impresiones": 1,
         "clics": 0
       },
       {
-        "nombre": "Indonesia",
+        "nombre": "India",
         "impresiones": 1,
         "clics": 0
       },
@@ -964,6 +1002,11 @@
         "clics": 0
       },
       {
+        "nombre": "Países Bajos",
+        "impresiones": 1,
+        "clics": 0
+      },
+      {
         "nombre": "Panamá",
         "impresiones": 1,
         "clics": 0
@@ -974,7 +1017,7 @@
         "clics": 0
       },
       {
-        "nombre": "Países Bajos",
+        "nombre": "Arabia Saudita",
         "impresiones": 1,
         "clics": 0
       },
@@ -1000,21 +1043,21 @@
       "nombre": "Posts de videos de turismo",
       "estado": "amarillo",
       "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
-      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 20 dic).",
+      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 21 dic).",
       "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
     },
     {
       "nombre": "Links de afiliado ParksNet",
       "estado": "sin_datos",
       "que_es": "Links en los posts del Acuario Oceánico, Space Adventure y el tour de Balneario Camboriú.",
-      "dato": "0 clics a ParksNet hasta el 20 dic, porque todavía nadie visitó esos posts.",
+      "dato": "0 clics a ParksNet hasta el 21 dic, porque todavía nadie visitó esos posts.",
       "lectura": "Ya se puede medir: Google Analytics registra los clics que salen del sitio. Se ve en este tablero."
     },
     {
       "nombre": "SEO de inicio y guías",
       "estado": "amarillo",
       "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
-      "dato": "69 apariciones en Google y 2 clics entre el 23 nov y el 19 dic. El inicio aparece en la posición 28.",
+      "dato": "75 apariciones en Google y 2 clics entre el 23 nov y el 20 dic. El inicio aparece en la posición 28.",
       "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos con 3 visitantes (lo mejor del sitio)."
     },
     {
@@ -1029,7 +1072,7 @@
     {
       "prioridad": 1,
       "titulo": "Poné el link de cada post en la descripción de su video de YouTube",
-      "por_que": "Hoy 47 de 49 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
+      "por_que": "Hoy 48 de 50 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
       "impacto": "Alto"
     },
     {
