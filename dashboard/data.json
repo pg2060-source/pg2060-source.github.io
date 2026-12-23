@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "sitio": "https://pabloyluisagarcia.com",
-  "actualizado": "2026-12-22T09:15:00-03:00",
-  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 21 de diciembre (último día completo). Los datos de Search Console llegan hasta el 20 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números.",
+  "actualizado": "2026-12-23T09:30:00-03:00",
+  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 22 de diciembre (último día completo). Los datos de Search Console llegan hasta el 21 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números y fechas.",
   "periodo": {
     "desde": "2026-11-23",
-    "hasta": "2026-12-21"
+    "hasta": "2026-12-22"
   },
   "resumen": {
     "hoy": {
@@ -19,32 +19,32 @@
     },
     "ultimos7": {
       "usuarios": 3,
-      "sesiones": 8,
+      "sesiones": 7,
       "paginas_vistas": 9,
-      "nota": "15–21 dic."
+      "nota": "16–22 dic."
     },
     "anteriores7": {
       "usuarios": 4,
       "sesiones": 9,
-      "paginas_vistas": 12,
-      "nota": "Compara el 15–21 dic contra el 8–14 dic. Ambas semanas están completas."
+      "paginas_vistas": 13,
+      "nota": "Compara el 16–22 dic contra el 9–15 dic. Ambas semanas están completas."
     },
     "total": {
       "usuarios": 20,
-      "sesiones": 50,
-      "paginas_vistas": 63,
+      "sesiones": 51,
+      "paginas_vistas": 66,
       "usuarios_nuevos": 19,
-      "tasa_interaccion": 0.44,
-      "rebote": 0.56,
-      "duracion_media_seg": 100,
-      "tiempo_activo_seg": 893
+      "tasa_interaccion": 0.45,
+      "rebote": 0.55,
+      "duracion_media_seg": 111,
+      "tiempo_activo_seg": 928
     },
     "google": {
       "clics": 2,
-      "impresiones": 75,
-      "ctr": 0.03,
+      "impresiones": 84,
+      "ctr": 0.02,
       "posicion_media": 39,
-      "nota": "Datos de Search Console del 23 nov al 20 dic."
+      "nota": "Datos de Search Console del 23 nov al 21 dic."
     }
   },
   "visitas_por_dia": [
@@ -250,13 +250,20 @@
       "sesiones": 1,
       "paginas_vistas": 1,
       "usuarios_nuevos": 1
+    },
+    {
+      "fecha": "2026-12-22",
+      "usuarios": 1,
+      "sesiones": 1,
+      "paginas_vistas": 3,
+      "usuarios_nuevos": 0
     }
   ],
   "fuentes": [
     {
       "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
       "clave": "direct",
-      "sesiones": 48,
+      "sesiones": 49,
       "usuarios": 19
     },
     {
@@ -285,14 +292,14 @@
       "sesiones": 28
     },
     {
+      "nombre": "Estados Unidos",
+      "usuarios": 4,
+      "sesiones": 13
+    },
+    {
       "nombre": "Colombia",
       "usuarios": 3,
       "sesiones": 7
-    },
-    {
-      "nombre": "Estados Unidos",
-      "usuarios": 3,
-      "sesiones": 12
     },
     {
       "nombre": "España",
@@ -309,7 +316,7 @@
     {
       "nombre": "Celular",
       "usuarios": 16,
-      "sesiones": 45
+      "sesiones": 46
     },
     {
       "nombre": "Computadora",
@@ -321,9 +328,9 @@
     {
       "ruta": "/",
       "nombre": "Inicio",
-      "vistas": 33,
+      "vistas": 34,
       "usuarios": 15,
-      "segundos_activos": 431
+      "segundos_activos": 444
     },
     {
       "ruta": "/blog/",
@@ -335,9 +342,9 @@
     {
       "ruta": "/guides/santa-catarina/",
       "nombre": "Guía de Santa Catarina",
-      "vistas": 5,
-      "usuarios": 3,
-      "segundos_activos": 245
+      "vistas": 7,
+      "usuarios": 4,
+      "segundos_activos": 267
     },
     {
       "ruta": "/no-such-page",
@@ -425,7 +432,7 @@
     },
     {
       "nombre": "Hicieron clic en la guía desde el inicio",
-      "cantidad": 2
+      "cantidad": 3
     },
     {
       "nombre": "Clic en botón de la guía",
@@ -573,6 +580,11 @@
         "fecha": "2026-12-20",
         "clics": 0,
         "impresiones": 6
+      },
+      {
+        "fecha": "2026-12-21",
+        "clics": 0,
+        "impresiones": 9
       }
     ],
     "consultas": [
@@ -590,15 +602,21 @@
       },
       {
         "texto": "baru island cartagena",
-        "impresiones": 2,
+        "impresiones": 3,
         "clics": 0,
-        "posicion": 81.5
+        "posicion": 79.3
       },
       {
         "texto": "brazil south america",
         "impresiones": 1,
         "clics": 0,
         "posicion": 58
+      },
+      {
+        "texto": "crossing the border walking to tijuana airport",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 49.5
       },
       {
         "texto": "dominican republic north america",
@@ -691,10 +709,22 @@
         "posicion": 77
       },
       {
+        "texto": "north america dominican republic",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 83
+      },
+      {
         "texto": "pablo and luis",
         "impresiones": 1,
         "clics": 0,
         "posicion": 82
+      },
+      {
+        "texto": "pablo luis garcia",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 26
       },
       {
         "texto": "peruvian",
@@ -784,15 +814,15 @@
     "paginas": [
       {
         "ruta": "/",
-        "impresiones": 3,
+        "impresiones": 5,
         "clics": 2,
-        "posicion": 28
+        "posicion": 22.2
       },
       {
         "ruta": "/blog/",
-        "impresiones": 2,
+        "impresiones": 3,
         "clics": 0,
-        "posicion": 4.5
+        "posicion": 4.7
       },
       {
         "ruta": "/blog/north-america/antigua-and-barbuda/",
@@ -801,10 +831,34 @@
         "posicion": 82
       },
       {
-        "ruta": "/blog/north-america/dominican-republic/",
+        "ruta": "/blog/north-america/cuba/",
         "impresiones": 1,
         "clics": 0,
-        "posicion": 78
+        "posicion": 3
+      },
+      {
+        "ruta": "/blog/north-america/dominica/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 7
+      },
+      {
+        "ruta": "/blog/north-america/dominican-republic/",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 80.5
+      },
+      {
+        "ruta": "/blog/north-america/grenada/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 4
+      },
+      {
+        "ruta": "/blog/north-america/jamaica/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 9
       },
       {
         "ruta": "/blog/north-america/mexico/la-paz/",
@@ -819,10 +873,22 @@
         "posicion": 77
       },
       {
+        "ruta": "/blog/north-america/mexico/tijuana/crossing-the-border-san-diego-to-tijuana-on-foot/",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 49.5
+      },
+      {
         "ruta": "/blog/north-america/nicaragua/",
+        "impresiones": 2,
+        "clics": 0,
+        "posicion": 7
+      },
+      {
+        "ruta": "/blog/north-america/trinidad-and-tobago/",
         "impresiones": 1,
         "clics": 0,
-        "posicion": 8
+        "posicion": 9
       },
       {
         "ruta": "/blog/south-america/brazil/",
@@ -856,9 +922,9 @@
       },
       {
         "ruta": "/blog/south-america/colombia/cartagena/baru-peninsula-near-cartagena/",
-        "impresiones": 2,
+        "impresiones": 4,
         "clics": 0,
-        "posicion": 81.5
+        "posicion": 61.3
       },
       {
         "ruta": "/blog/south-america/colombia/santa-marta/",
@@ -880,15 +946,15 @@
       },
       {
         "ruta": "/blog/south-america/guyana/",
-        "impresiones": 4,
+        "impresiones": 6,
         "clics": 0,
-        "posicion": 61.8
+        "posicion": 44.3
       },
       {
         "ruta": "/blog/south-america/paraguay/",
-        "impresiones": 1,
+        "impresiones": 2,
         "clics": 0,
-        "posicion": 59
+        "posicion": 33.5
       },
       {
         "ruta": "/blog/south-america/peru/",
@@ -917,28 +983,13 @@
     ],
     "paises": [
       {
-        "nombre": "Estados Unidos",
-        "impresiones": 43,
-        "clics": 0
-      },
-      {
-        "nombre": "Canadá",
-        "impresiones": 4,
-        "clics": 0
-      },
-      {
-        "nombre": "Bangladés",
-        "impresiones": 3,
-        "clics": 0
-      },
-      {
-        "nombre": "Reino Unido",
-        "impresiones": 3,
-        "clics": 0
-      },
-      {
         "nombre": "Brasil",
         "impresiones": 2,
+        "clics": 1
+      },
+      {
+        "nombre": "Chile",
+        "impresiones": 1,
         "clics": 1
       },
       {
@@ -947,12 +998,22 @@
         "clics": 0
       },
       {
-        "nombre": "Chile",
+        "nombre": "Azerbaiyán",
         "impresiones": 1,
-        "clics": 1
+        "clics": 0
       },
       {
-        "nombre": "Azerbaiyán",
+        "nombre": "Bangladés",
+        "impresiones": 3,
+        "clics": 0
+      },
+      {
+        "nombre": "Canadá",
+        "impresiones": 4,
+        "clics": 0
+      },
+      {
+        "nombre": "China",
         "impresiones": 1,
         "clics": 0
       },
@@ -969,6 +1030,11 @@
       {
         "nombre": "Finlandia",
         "impresiones": 1,
+        "clics": 0
+      },
+      {
+        "nombre": "Reino Unido",
+        "impresiones": 4,
         "clics": 0
       },
       {
@@ -998,6 +1064,11 @@
       },
       {
         "nombre": "Myanmar",
+        "impresiones": 1,
+        "clics": 0
+      },
+      {
+        "nombre": "Mauricio",
         "impresiones": 1,
         "clics": 0
       },
@@ -1032,6 +1103,11 @@
         "clics": 0
       },
       {
+        "nombre": "Estados Unidos",
+        "impresiones": 49,
+        "clics": 0
+      },
+      {
         "nombre": "Uzbekistán",
         "impresiones": 1,
         "clics": 0
@@ -1043,22 +1119,22 @@
       "nombre": "Posts de videos de turismo",
       "estado": "amarillo",
       "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
-      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 21 dic).",
+      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 22 dic).",
       "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
     },
     {
       "nombre": "Links de afiliado ParksNet",
       "estado": "sin_datos",
       "que_es": "Links en los posts del Acuario Oceánico, Space Adventure y el tour de Balneario Camboriú.",
-      "dato": "0 clics a ParksNet hasta el 21 dic, porque todavía nadie visitó esos posts.",
+      "dato": "0 clics a ParksNet hasta el 22 dic, porque todavía nadie visitó esos posts.",
       "lectura": "Ya se puede medir: Google Analytics registra los clics que salen del sitio. Se ve en este tablero."
     },
     {
       "nombre": "SEO de inicio y guías",
       "estado": "amarillo",
       "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
-      "dato": "75 apariciones en Google y 2 clics entre el 23 nov y el 20 dic. El inicio aparece en la posición 28.",
-      "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos con 3 visitantes (lo mejor del sitio)."
+      "dato": "84 apariciones en Google y 2 clics entre el 23 nov y el 21 dic. El inicio aparece en la posición 22.",
+      "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos con 4 visitantes (lo mejor del sitio)."
     },
     {
       "nombre": "Mapa del sitio (sitemap)",
@@ -1072,7 +1148,7 @@
     {
       "prioridad": 1,
       "titulo": "Poné el link de cada post en la descripción de su video de YouTube",
-      "por_que": "Hoy 48 de 50 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
+      "por_que": "Hoy 49 de 51 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
       "impacto": "Alto"
     },
     {
@@ -1084,7 +1160,7 @@
     {
       "prioridad": 3,
       "titulo": "Llevar gente a la guía de Santa Catarina desde los posts",
-      "por_que": "2 de 3 visitantes de la guía dejaron sus datos y pasaron en promedio más de 1 minuto. Es lo que mejor convierte. Sumar un aviso a la guía en los posts de Santa Catarina.",
+      "por_que": "2 de 4 visitantes de la guía dejaron sus datos y pasaron en promedio más de 1 minuto. Es lo que mejor convierte. Sumar un aviso a la guía en los posts de Santa Catarina.",
       "impacto": "Alto"
     },
     {
