@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "sitio": "https://pabloyluisagarcia.com",
-  "actualizado": "2026-12-23T09:30:00-03:00",
-  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 22 de diciembre (último día completo). Los datos de Search Console llegan hasta el 21 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números y fechas.",
+  "actualizado": "2026-12-24T09:17:00-03:00",
+  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 23 de diciembre (último día completo). Los datos de Search Console llegan hasta el 22 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números y fechas.",
   "periodo": {
     "desde": "2026-11-23",
-    "hasta": "2026-12-22"
+    "hasta": "2026-12-23"
   },
   "resumen": {
     "hoy": {
@@ -14,37 +14,37 @@
       "nota": "Hoy todavía no hay datos: Google Analytics tarda unas horas en mostrarlos."
     },
     "ayer": {
-      "usuarios": 1,
-      "sesiones": 1
+      "usuarios": 2,
+      "sesiones": 2
     },
     "ultimos7": {
-      "usuarios": 3,
-      "sesiones": 7,
-      "paginas_vistas": 9,
-      "nota": "16–22 dic."
+      "usuarios": 4,
+      "sesiones": 5,
+      "paginas_vistas": 7,
+      "nota": "17–23 dic."
     },
     "anteriores7": {
-      "usuarios": 4,
-      "sesiones": 9,
-      "paginas_vistas": 13,
-      "nota": "Compara el 16–22 dic contra el 9–15 dic. Ambas semanas están completas."
+      "usuarios": 3,
+      "sesiones": 10,
+      "paginas_vistas": 11,
+      "nota": "Compara el 17–23 dic contra el 10–16 dic. Ambas semanas están completas."
     },
     "total": {
-      "usuarios": 20,
-      "sesiones": 51,
-      "paginas_vistas": 66,
-      "usuarios_nuevos": 19,
-      "tasa_interaccion": 0.45,
-      "rebote": 0.55,
-      "duracion_media_seg": 111,
-      "tiempo_activo_seg": 928
+      "usuarios": 21,
+      "sesiones": 53,
+      "paginas_vistas": 68,
+      "usuarios_nuevos": 20,
+      "tasa_interaccion": 0.47,
+      "rebote": 0.53,
+      "duracion_media_seg": 125,
+      "tiempo_activo_seg": 1067
     },
     "google": {
       "clics": 2,
-      "impresiones": 84,
+      "impresiones": 94,
       "ctr": 0.02,
-      "posicion_media": 39,
-      "nota": "Datos de Search Console del 23 nov al 21 dic."
+      "posicion_media": 38,
+      "nota": "Datos de Search Console del 23 nov al 22 dic."
     }
   },
   "visitas_por_dia": [
@@ -257,14 +257,21 @@
       "sesiones": 1,
       "paginas_vistas": 3,
       "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-23",
+      "usuarios": 2,
+      "sesiones": 2,
+      "paginas_vistas": 2,
+      "usuarios_nuevos": 1
     }
   ],
   "fuentes": [
     {
       "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
       "clave": "direct",
-      "sesiones": 49,
-      "usuarios": 19
+      "sesiones": 51,
+      "usuarios": 20
     },
     {
       "nombre": "Google (búsqueda orgánica)",
@@ -288,13 +295,13 @@
   "paises": [
     {
       "nombre": "Brasil",
-      "usuarios": 12,
-      "sesiones": 28
+      "usuarios": 13,
+      "sesiones": 29
     },
     {
       "nombre": "Estados Unidos",
       "usuarios": 4,
-      "sesiones": 13
+      "sesiones": 14
     },
     {
       "nombre": "Colombia",
@@ -316,21 +323,21 @@
     {
       "nombre": "Celular",
       "usuarios": 16,
-      "sesiones": 46
+      "sesiones": 47
     },
     {
       "nombre": "Computadora",
-      "usuarios": 4,
-      "sesiones": 5
+      "usuarios": 5,
+      "sesiones": 6
     }
   ],
   "paginas_top": [
     {
       "ruta": "/",
       "nombre": "Inicio",
-      "vistas": 34,
-      "usuarios": 15,
-      "segundos_activos": 444
+      "vistas": 35,
+      "usuarios": 16,
+      "segundos_activos": 473
     },
     {
       "ruta": "/blog/",
@@ -394,6 +401,13 @@
       "vistas": 1,
       "usuarios": 1,
       "segundos_activos": 9
+    },
+    {
+      "ruta": "/blog/south-america/colombia/villa-de-leyva/",
+      "nombre": "Blog: Villa de Leyva",
+      "vistas": 1,
+      "usuarios": 1,
+      "segundos_activos": 110
     },
     {
       "ruta": "/blog/south-america/colombia/villa-de-leyva/villa-de-leyva-guide/",
@@ -585,6 +599,11 @@
         "fecha": "2026-12-21",
         "clics": 0,
         "impresiones": 9
+      },
+      {
+        "fecha": "2026-12-22",
+        "clics": 0,
+        "impresiones": 10
       }
     ],
     "consultas": [
@@ -611,6 +630,12 @@
         "impresiones": 1,
         "clics": 0,
         "posicion": 58
+      },
+      {
+        "texto": "castillo de salgar",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 65
       },
       {
         "texto": "crossing the border walking to tijuana airport",
@@ -673,6 +698,12 @@
         "posicion": 7
       },
       {
+        "texto": "la pas mexico",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 62
+      },
+      {
         "texto": "la paz bay",
         "impresiones": 1,
         "clics": 0,
@@ -707,6 +738,12 @@
         "impresiones": 1,
         "clics": 0,
         "posicion": 77
+      },
+      {
+        "texto": "mexico border tijuana",
+        "impresiones": 6,
+        "clics": 0,
+        "posicion": 6
       },
       {
         "texto": "north america dominican republic",
@@ -862,21 +899,21 @@
       },
       {
         "ruta": "/blog/north-america/mexico/la-paz/",
-        "impresiones": 7,
+        "impresiones": 8,
         "clics": 0,
-        "posicion": 74.7
+        "posicion": 73.1
       },
       {
         "ruta": "/blog/north-america/mexico/tijuana/",
-        "impresiones": 3,
+        "impresiones": 10,
         "clics": 0,
-        "posicion": 77
+        "posicion": 35.4
       },
       {
         "ruta": "/blog/north-america/mexico/tijuana/crossing-the-border-san-diego-to-tijuana-on-foot/",
-        "impresiones": 2,
+        "impresiones": 3,
         "clics": 0,
-        "posicion": 49.5
+        "posicion": 62
       },
       {
         "ruta": "/blog/north-america/nicaragua/",
@@ -925,6 +962,12 @@
         "impresiones": 4,
         "clics": 0,
         "posicion": 61.3
+      },
+      {
+        "ruta": "/blog/south-america/colombia/puerto-colombia/castillo-de-salgar-puerto-colombia/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 65
       },
       {
         "ruta": "/blog/south-america/colombia/santa-marta/",
@@ -1034,7 +1077,7 @@
       },
       {
         "nombre": "Reino Unido",
-        "impresiones": 4,
+        "impresiones": 11,
         "clics": 0
       },
       {
@@ -1104,7 +1147,7 @@
       },
       {
         "nombre": "Estados Unidos",
-        "impresiones": 49,
+        "impresiones": 52,
         "clics": 0
       },
       {
@@ -1119,28 +1162,28 @@
       "nombre": "Posts de videos de turismo",
       "estado": "amarillo",
       "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
-      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 22 dic).",
+      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 23 dic).",
       "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
     },
     {
       "nombre": "Links de afiliado ParksNet",
       "estado": "sin_datos",
       "que_es": "Links en los posts del Acuario Oceánico, Space Adventure y el tour de Balneario Camboriú.",
-      "dato": "0 clics a ParksNet hasta el 22 dic, porque todavía nadie visitó esos posts.",
+      "dato": "0 clics a ParksNet hasta el 23 dic, porque todavía nadie visitó esos posts.",
       "lectura": "Ya se puede medir: Google Analytics registra los clics que salen del sitio. Se ve en este tablero."
     },
     {
       "nombre": "SEO de inicio y guías",
       "estado": "amarillo",
       "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
-      "dato": "84 apariciones en Google y 2 clics entre el 23 nov y el 21 dic. El inicio aparece en la posición 22.",
+      "dato": "94 apariciones en Google y 2 clics entre el 23 nov y el 22 dic. El inicio aparece en la posición 22.",
       "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos con 4 visitantes (lo mejor del sitio)."
     },
     {
       "nombre": "Mapa del sitio (sitemap)",
       "estado": "verde",
       "que_es": "Lista de 81 páginas, reenviada a Google el 8 de diciembre.",
-      "dato": "Google lo leyó por última vez el 16 dic sin errores ni avisos. 0 de 81 páginas figuran indexadas por ahora.",
+      "dato": "Google lo leyó por última vez el 21 dic sin errores ni avisos. 0 de 81 páginas figuran indexadas por ahora.",
       "lectura": "Bien hecho. La indexación de las páginas nuevas puede tardar varios días."
     }
   ],
@@ -1148,7 +1191,7 @@
     {
       "prioridad": 1,
       "titulo": "Poné el link de cada post en la descripción de su video de YouTube",
-      "por_que": "Hoy 49 de 51 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
+      "por_que": "Hoy 51 de 53 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
       "impacto": "Alto"
     },
     {
