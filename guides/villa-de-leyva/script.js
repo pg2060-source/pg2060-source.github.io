@@ -2,7 +2,7 @@
    LEAD_ENDPOINT is the Apps Script web app URL (ends in /exec).
    Leave it empty to show direct PDF downloads instead of the lead form.
    GUIDE_URL_ES and GUIDE_URL_EN are the site PDF paths. */
-const LEAD_ENDPOINT = "";
+const LEAD_ENDPOINT = "https://script.google.com/macros/s/AKfycbwRLAVtqYhtubhPfSP72Lpso3doPw0OTP1Sm7UVpS5XXuyvHz8-YiSUh959Hxcwl4sm4w/exec";
 const GUIDE_URL_ES = "/guides/villa-de-leyva/pdf/guia-villa-de-leyva-raquira-es.pdf";
 const GUIDE_URL_EN = "/guides/villa-de-leyva/pdf/villa-de-leyva-raquira-guide-en.pdf";
 
