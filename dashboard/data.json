@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "sitio": "https://pabloyluisagarcia.com",
-  "actualizado": "2026-12-29T09:15:00-03:00",
-  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 28 de diciembre (último día completo). Los datos de Search Console llegan hasta el 27 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números y fechas.",
+  "actualizado": "2026-12-30T09:11:47-03:00",
+  "nota_datos": "Google Analytics empezó a registrar visitas el 23 de noviembre de 2026, así que todavía hay muy pocos datos. Las cifras son reales, pero chicas: no sacar conclusiones fuertes todavía. Los días sin filas en Google Analytics se muestran con 0. Los datos de Google Analytics llegan hasta el 29 de diciembre (último día completo). Los datos de Search Console llegan hasta el 28 de diciembre, porque Google los publica con 2 o 3 días de demora. El texto de las estrategias y recomendaciones es el de la última revisión (9 dic); solo se actualizaron los números y fechas.",
   "periodo": {
     "desde": "2026-11-23",
-    "hasta": "2026-12-28"
+    "hasta": "2026-12-29"
   },
   "resumen": {
     "hoy": {
@@ -15,36 +15,36 @@
     },
     "ayer": {
       "usuarios": 0,
-      "sesiones": 2
+      "sesiones": 1
     },
     "ultimos7": {
-      "usuarios": 4,
+      "usuarios": 3,
       "sesiones": 14,
-      "paginas_vistas": 18,
-      "nota": "22–28 dic."
+      "paginas_vistas": 16,
+      "nota": "23–29 dic."
     },
     "anteriores7": {
       "usuarios": 3,
-      "sesiones": 8,
+      "sesiones": 7,
       "paginas_vistas": 9,
-      "nota": "Compara el 22–28 dic contra el 15–21 dic. Ambas semanas están completas."
+      "nota": "Compara el 23–29 dic contra el 16–22 dic. Ambas semanas están completas."
     },
     "total": {
       "usuarios": 22,
-      "sesiones": 64,
-      "paginas_vistas": 81,
+      "sesiones": 65,
+      "paginas_vistas": 82,
       "usuarios_nuevos": 21,
       "tasa_interaccion": 0.45,
       "rebote": 0.55,
-      "duracion_media_seg": 164,
+      "duracion_media_seg": 162,
       "tiempo_activo_seg": 1156
     },
     "google": {
       "clics": 2,
-      "impresiones": 172,
+      "impresiones": 195,
       "ctr": 0.01,
-      "posicion_media": 47,
-      "nota": "Datos de Search Console del 23 nov al 27 dic."
+      "posicion_media": 46,
+      "nota": "Datos de Search Console del 23 nov al 28 dic."
     }
   },
   "visitas_por_dia": [
@@ -299,13 +299,20 @@
       "sesiones": 2,
       "paginas_vistas": 2,
       "usuarios_nuevos": 0
+    },
+    {
+      "fecha": "2026-12-29",
+      "usuarios": 0,
+      "sesiones": 1,
+      "paginas_vistas": 1,
+      "usuarios_nuevos": 0
     }
   ],
   "fuentes": [
     {
       "nombre": "Directo (escriben la dirección o vienen de un link sin datos)",
       "clave": "direct",
-      "sesiones": 62,
+      "sesiones": 63,
       "usuarios": 21
     },
     {
@@ -331,7 +338,7 @@
     {
       "nombre": "Brasil",
       "usuarios": 14,
-      "sesiones": 39
+      "sesiones": 40
     },
     {
       "nombre": "Estados Unidos",
@@ -363,14 +370,14 @@
     {
       "nombre": "Computadora",
       "usuarios": 5,
-      "sesiones": 15
+      "sesiones": 16
     }
   ],
   "paginas_top": [
     {
       "ruta": "/",
       "nombre": "Inicio",
-      "vistas": 48,
+      "vistas": 49,
       "usuarios": 17,
       "segundos_activos": 562
     },
@@ -664,6 +671,11 @@
         "fecha": "2026-12-27",
         "clics": 0,
         "impresiones": 19
+      },
+      {
+        "fecha": "2026-12-28",
+        "clics": 0,
+        "impresiones": 23
       }
     ],
     "consultas": [
@@ -746,6 +758,24 @@
         "posicion": 65
       },
       {
+        "texto": "cbx san diego to tijuana",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 63
+      },
+      {
+        "texto": "columbia bogota",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 58
+      },
+      {
+        "texto": "como cruzar de san diego a tijuana caminando",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 64
+      },
+      {
         "texto": "crossing border from san diego to tijuana",
         "impresiones": 1,
         "clics": 0,
@@ -777,9 +807,9 @@
       },
       {
         "texto": "duitama",
-        "impresiones": 1,
+        "impresiones": 3,
         "clics": 0,
-        "posicion": 56
+        "posicion": 49.3
       },
       {
         "texto": "ecuador",
@@ -798,6 +828,12 @@
         "impresiones": 6,
         "clics": 0,
         "posicion": 83.3
+      },
+      {
+        "texto": "falls in paraguay",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 58
       },
       {
         "texto": "ferias santa catarina",
@@ -848,10 +884,22 @@
         "posicion": 89
       },
       {
+        "texto": "iguazu falls travel guide",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 85
+      },
+      {
         "texto": "interior de santa catarina",
         "impresiones": 1,
         "clics": 0,
         "posicion": 39
+      },
+      {
+        "texto": "is the dominican republic in north america",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 75
       },
       {
         "texto": "joaquina praia",
@@ -932,10 +980,16 @@
         "posicion": 26
       },
       {
-        "texto": "patagonia travel guide",
-        "impresiones": 7,
+        "texto": "paraguay falls",
+        "impresiones": 1,
         "clics": 0,
-        "posicion": 7.3
+        "posicion": 64
+      },
+      {
+        "texto": "patagonia travel guide",
+        "impresiones": 11,
+        "clics": 0,
+        "posicion": 5
       },
       {
         "texto": "peruvian",
@@ -968,10 +1022,16 @@
         "posicion": 11
       },
       {
-        "texto": "puerto colombia",
-        "impresiones": 4,
+        "texto": "puente de san diego",
+        "impresiones": 1,
         "clics": 0,
-        "posicion": 23.8
+        "posicion": 69
+      },
+      {
+        "texto": "puerto colombia",
+        "impresiones": 5,
+        "clics": 0,
+        "posicion": 27.4
       },
       {
         "texto": "puerto colombia atlantico colombia",
@@ -1100,6 +1160,18 @@
         "posicion": 91
       },
       {
+        "texto": "waterfalls in paraguay",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 8
+      },
+      {
+        "texto": "waterfalls paraguay",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 73
+      },
+      {
         "texto": "what is trinidad and tobago like",
         "impresiones": 1,
         "clics": 0,
@@ -1151,9 +1223,9 @@
       },
       {
         "ruta": "/blog/north-america/dominican-republic/",
-        "impresiones": 5,
+        "impresiones": 6,
         "clics": 0,
-        "posicion": 67.4
+        "posicion": 68.7
       },
       {
         "ruta": "/blog/north-america/grenada/",
@@ -1181,9 +1253,9 @@
       },
       {
         "ruta": "/blog/north-america/mexico/tijuana/crossing-the-border-san-diego-to-tijuana-on-foot/",
-        "impresiones": 21,
+        "impresiones": 24,
         "clics": 0,
-        "posicion": 79.1
+        "posicion": 77.4
       },
       {
         "ruta": "/blog/north-america/nicaragua/",
@@ -1199,27 +1271,27 @@
       },
       {
         "ruta": "/blog/north-america/trinidad-and-tobago/",
-        "impresiones": 4,
+        "impresiones": 5,
         "clics": 0,
-        "posicion": 24.5
+        "posicion": 21
       },
       {
         "ruta": "/blog/south-america/argentina/argentine-patagonia-travel-guide/",
-        "impresiones": 9,
+        "impresiones": 13,
         "clics": 0,
-        "posicion": 13
+        "posicion": 9.3
       },
       {
         "ruta": "/blog/south-america/argentina/iguazu-falls-travel-guide/",
-        "impresiones": 5,
+        "impresiones": 6,
         "clics": 0,
-        "posicion": 77.6
+        "posicion": 78.8
       },
       {
         "ruta": "/blog/south-america/argentina/puerto-iguazu/iguazu-falls-argentina-brazil-paraguay-trip/",
-        "impresiones": 7,
+        "impresiones": 14,
         "clics": 0,
-        "posicion": 77.4
+        "posicion": 65.9
       },
       {
         "ruta": "/blog/south-america/brazil/",
@@ -1265,9 +1337,9 @@
       },
       {
         "ruta": "/blog/south-america/colombia/bogota/",
-        "impresiones": 1,
+        "impresiones": 2,
         "clics": 0,
-        "posicion": 6
+        "posicion": 32
       },
       {
         "ruta": "/blog/south-america/colombia/cartagena/baru-peninsula-near-cartagena/",
@@ -1283,21 +1355,21 @@
       },
       {
         "ruta": "/blog/south-america/colombia/duitama/duitama-pueblito-boyacense-colombia/",
-        "impresiones": 2,
+        "impresiones": 4,
         "clics": 0,
-        "posicion": 32.5
+        "posicion": 39.3
       },
       {
         "ruta": "/blog/south-america/colombia/puerto-colombia/",
-        "impresiones": 5,
+        "impresiones": 6,
         "clics": 0,
-        "posicion": 24.2
+        "posicion": 27.2
       },
       {
         "ruta": "/blog/south-america/colombia/puerto-colombia/castillo-de-salgar-puerto-colombia/",
-        "impresiones": 1,
+        "impresiones": 2,
         "clics": 0,
-        "posicion": 65
+        "posicion": 38
       },
       {
         "ruta": "/blog/south-america/colombia/santa-marta/",
@@ -1316,6 +1388,12 @@
         "impresiones": 3,
         "clics": 0,
         "posicion": 38
+      },
+      {
+        "ruta": "/blog/south-america/colombia/villa-de-leyva/sunset-in-villa-de-leyva-colombia/",
+        "impresiones": 1,
+        "clics": 0,
+        "posicion": 26
       },
       {
         "ruta": "/blog/south-america/ecuador/",
@@ -1372,13 +1450,18 @@
         "clics": 1
       },
       {
+        "nombre": "Albania",
+        "impresiones": 1,
+        "clics": 0
+      },
+      {
         "nombre": "Argentina",
-        "impresiones": 7,
+        "impresiones": 11,
         "clics": 0
       },
       {
         "nombre": "Australia",
-        "impresiones": 2,
+        "impresiones": 3,
         "clics": 0
       },
       {
@@ -1393,7 +1476,7 @@
       },
       {
         "nombre": "Bangladés",
-        "impresiones": 3,
+        "impresiones": 4,
         "clics": 0
       },
       {
@@ -1423,11 +1506,16 @@
       },
       {
         "nombre": "Reino Unido",
-        "impresiones": 13,
+        "impresiones": 14,
         "clics": 0
       },
       {
         "nombre": "Grecia",
+        "impresiones": 1,
+        "clics": 0
+      },
+      {
+        "nombre": "Hong Kong",
         "impresiones": 1,
         "clics": 0
       },
@@ -1503,7 +1591,7 @@
       },
       {
         "nombre": "Estados Unidos",
-        "impresiones": 110,
+        "impresiones": 124,
         "clics": 0
       },
       {
@@ -1518,21 +1606,21 @@
       "nombre": "Posts de videos de turismo",
       "estado": "amarillo",
       "que_es": "20 posts nuevos con el video embebido, publicados el 1 y 2 de diciembre.",
-      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 28 dic).",
+      "dato": "Todavía 0 visitas a los 20 posts nuevos (hasta el 29 dic).",
       "lectura": "Es normal: Google tarda semanas en mostrarlos. Mirar de nuevo en 2 a 4 semanas."
     },
     {
       "nombre": "Links de afiliado ParksNet",
       "estado": "sin_datos",
       "que_es": "Links en los posts del Acuario Oceánico, Space Adventure y el tour de Balneario Camboriú.",
-      "dato": "0 clics a ParksNet hasta el 28 dic, porque todavía nadie visitó esos posts.",
+      "dato": "0 clics a ParksNet hasta el 29 dic, porque todavía nadie visitó esos posts.",
       "lectura": "Ya se puede medir: Google Analytics registra los clics que salen del sitio. Se ve en este tablero."
     },
     {
       "nombre": "SEO de inicio y guías",
       "estado": "amarillo",
       "que_es": "Mejoras de títulos y descripciones del 1 de diciembre.",
-      "dato": "172 apariciones en Google y 2 clics entre el 23 nov y el 27 dic. El inicio aparece en la posición 20.",
+      "dato": "195 apariciones en Google y 2 clics entre el 23 nov y el 28 dic. El inicio aparece en la posición 20.",
       "lectura": "Google ya nos ve, pero estamos en páginas lejanas. La guía de Santa Catarina ya generó 2 contactos con 4 visitantes (lo mejor del sitio)."
     },
     {
@@ -1547,7 +1635,7 @@
     {
       "prioridad": 1,
       "titulo": "Poné el link de cada post en la descripción de su video de YouTube",
-      "por_que": "Hoy 62 de 64 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
+      "por_que": "Hoy 63 de 65 visitas son directas y nadie llegó desde YouTube. Es la forma más rápida de llevar gente a los 20 posts nuevos.",
       "impacto": "Alto"
     },
     {
